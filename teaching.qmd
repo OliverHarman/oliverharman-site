@@ -44,7 +44,12 @@ local government; and using economics in government.
   [Teaches the principles of urban economics and their applied usefulness in urban development, to mid-career urban professionals from across Africa.]{.desc}
   [**2024 cohort:** rated 4.3/5 as lecturer; 92% rated the module very valuable.]{.edition}
   [**2025 cohort:** rated 4.8/5 as lecturer and 4.6/5 for the module; 98% rated it very valuable.]{.edition}
+  [**2026 cohort:** 72 students, taken through assessment, marking and presentations.]{.edition}
   [[Student feedback](#feedback-ase)]{.links}
+
+- **Training of trainers, University Coalition on Curricula for Cities** (2026)
+  [Trainer. A coalition led by the Africa Urban Lab]{.venue}
+  [Trained non-economists from ten African institutions to teach urban economics to non-economists.]{.desc}
 
 - **Using Economics in Government** (2023–2025)
   [Seminar leader. BSc third year, School of Politics and Economics, King's College London. Convened by Dr Maia King]{.venue}
