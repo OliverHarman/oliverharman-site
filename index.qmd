@@ -111,6 +111,7 @@ Oxford, I am nearly always available for a cup of tea.
 ## Updates
 
 ::: {.updates}
+- [Dec 2026]{.date} Presented my DPhil thesis, *Power and Place*, at the [African School of Governance](https://asg.ac/) in Kigali, in an open seminar that closed Professor Blessings Chinsinga's course, Local Governance in Africa.
 - [Nov 2026]{.date} Passed the viva for my DPhil thesis, *Power and Place: Decentralisation, Urbanisation and Local Economic Development in Africa*, at the University of Oxford.
 - [Nov 2026]{.date} *Green Global Value Chains for Sustainable Development*, with Riccardo Crescenzi, published by Cambridge University Press on 18 November, open access on Cambridge Core. [Read it free](https://doi.org/10.1017/9781009623766) or see [about the book](green-global-value-chains.qmd).
 - [Nov 2026]{.date} ["Can global value chains go green? Trade, investment and the net-zero development challenge"](https://www.lse.ac.uk/events/global-value-chains), an LSE public event marking the book, on 18 November with Erik Berglöf, Riccardo Crescenzi, Ralph de Haas and Daria Taglioni, chaired by Jonathan Pershing. On campus and online.

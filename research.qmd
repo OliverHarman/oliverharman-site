@@ -241,6 +241,7 @@ Drafts not linked below are available on request.
 ## Selected presentations
 
 ::: {.talks}
+- [2026]{.date} *Power and Place: Decentralisation, Urbanisation and Local Economic Development in Africa*. Open seminar closing Professor Blessings Chinsinga's course, Local Governance in Africa, African School of Governance, Kigali
 - [2026]{.date} *Still Too Early—or Too Slow? Urbanisation and Unequal Public Goods in African Cities*. CSAE Conference, University of Oxford
 - [2025]{.date} *Authority in African Cities*. Sustainable Urban Development Seminar, University of Oxford
 - [2025]{.date} *(Local) Public Goods in Africa*. RSA Student and Early Career Conference, London
