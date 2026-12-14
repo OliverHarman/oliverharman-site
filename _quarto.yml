@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: _tools/archive_meta.py
   resources:
     - CNAME
     - assets/
@@ -26,6 +27,8 @@ website:
         menu:
           - href: research.qmd
             text: Research overview
+          - href: archive/index.qmd
+            text: Paper archive
           - href: green-global-value-chains.qmd
             text: "Book: Green Global Value Chains"
           - href: harnessing-global-value-chains.qmd

@@ -1,0 +1,89 @@
+---
+title: "Enhancing the Financial Position of Cities: Evidence from Hargeisa"
+description: "How Hargeisa raised municipal revenue in a fragile setting with simple digitised accounting and billing and an area-based property tax."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Victoria Delbridge
+    - Oliver Harman
+    - Ahmedi Yusuf
+    - Priya Manwaring
+    - Astrid Haas
+    - Anthony J. Venables
+  issued: 2022-03-01
+  publisher: UN-Habitat and International Growth Centre
+  collection-title: Financing Sustainable Urban Development
+  number: "Case Study 4"
+  doi: 10.35489/bsg-igc-wp_2022/4
+  language: en
+  url: https://www.oliverharman.me/archive/enhancing-financial-position-cities-hargeisa/
+  pdf-url: https://www.oliverharman.me/archive/enhancing-financial-position-cities-hargeisa/enhancing-financial-position-cities-hargeisa.pdf
+  keyword: "municipal finance, property tax, own-source revenue, fragile states, Hargeisa, Somaliland"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/enhancing-financial-position-cities-hargeisa/">
+---
+
+[[Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Harman, O., Yusuf, A., Manwaring, P., Haas, A., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
+
+*Financing Sustainable Urban Development*, Case Study 4. UN-Habitat and the
+International Growth Centre, March 2022. Funded by the European Union.
+[doi:10.35489/bsg-igc-wp_2022/4](https://doi.org/10.35489/bsg-igc-wp_2022/4)
+
+[**[Download the PDF](enhancing-financial-position-cities-hargeisa.pdf)** (0.7 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/enhancing-financial-position-cities-evidence-hargeisa) &nbsp;·&nbsp; [French translation](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-hargeisa-somaliland) &nbsp;·&nbsp; [Somali translation](https://www.theigc.org/publications/xoojinta-booska-maaliyadeed-magaalooyinka-caddayn-laga-sameeyey-hargeysa)]{.fields}
+
+## Summary
+
+The City of Hargeisa, despite being in the very early stages of enhancing its
+financial position, has achieved significant reform in just a few years since
+its democratic establishment in 2002. The successes achieved are even more
+remarkable, considering the fragile context of Somaliland after 30 years of
+civil war within Somalia, which left widespread destruction and devastation in
+the city. This is compounded by Somaliland's lack of recognition as a sovereign
+state by the international community. The case provides an illustrative
+example of leveraging urbanisation to raise municipal revenues for public
+service delivery, and in building local government legitimacy to better deliver
+to the populace. Given the context, the reforms are those that are easy to
+implement and effective, including the application of a simple digitised
+accounting and billing system, and a fit-for-purpose area-based property tax
+system. Where other cities have struggled to service more people with a
+stagnant revenue base, Hargeisa's reforms have meant that population growth has
+resulted in increased revenues from property taxes and daily vendor
+collections. At the same time, private contributions of land on the peri-urban
+fringes offer an opportunity for in-kind land value capture and planned
+development in the future. Their successes are reinforced by the legitimacy
+built through participatory governance, which demonstrates what is achievable
+when communities, local government and the private sector work together.
+
+While Hargeisa has made progress on the basics of own-source revenue, much more
+is yet to be done to finance future development. Local government capital
+expenditure, for instance, is often far below what is budgeted. This is
+influenced by public demand for current and visible service delivery over and
+above less visible long-term investments. Furthermore, due to Somaliland's
+internationally unrecognised status as an independent country, Hargeisa
+received limited development assistance when compared to other cities in
+similar contexts. However, a small coordinated effort through a coalition of UN
+agencies has fundamentally shaped some of the city's reforms. As the country
+begins to formalise its financial sector, opening up to commercial banking and
+international investment, development support will be needed to ensure local
+governments and the private sector are able to capitalise on the opportunities
+this presents.
+
+## About the series
+
+This is one of five city case studies, on Dakar, Hargeisa, Kampala, Kisumu and
+Mzuzu, prepared for an initiative requested by the European Parliament and
+implemented by the European Commission and UN-Habitat, with support from the
+International Growth Centre. The initiative identified measures to help
+mobilise financing for urban development at all levels of government. My
+other case studies in the series are in the [paper archive](../index.qmd).
+
+## How to cite
+
+Delbridge, V., Harman, O., Yusuf, A., Manwaring, P., Haas, A., and Venables,
+A.J. (2022). *Enhancing the Financial Position of Cities: Evidence from
+Hargeisa*. Financing Sustainable Urban Development, Case Study 4. UN-Habitat
+and International Growth Centre. <https://doi.org/10.35489/bsg-igc-wp_2022/4>

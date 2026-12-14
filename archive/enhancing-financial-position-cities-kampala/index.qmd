@@ -1,0 +1,80 @@
+---
+title: "Enhancing the Financial Position of Cities: Evidence from Kampala"
+description: "How institutional and administrative reform in Kampala tripled the city's own-source revenue between 2010/11 and 2018/19."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Victoria Delbridge
+    - Astrid Haas
+    - Oliver Harman
+    - Anthony J. Venables
+  issued: 2022-03-01
+  publisher: UN-Habitat and International Growth Centre
+  collection-title: Financing Sustainable Urban Development
+  number: "Case Study 2"
+  doi: 10.35489/bsg-igc-wp_2022/2
+  language: en
+  url: https://www.oliverharman.me/archive/enhancing-financial-position-cities-kampala/
+  pdf-url: https://www.oliverharman.me/archive/enhancing-financial-position-cities-kampala/enhancing-financial-position-cities-kampala.pdf
+  keyword: "municipal finance, own-source revenue, revenue administration, Kampala, Uganda"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/enhancing-financial-position-cities-kampala/">
+---
+
+[[Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Haas, A., Harman, O., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
+
+*Financing Sustainable Urban Development*, Case Study 2. UN-Habitat and the
+International Growth Centre, March 2022. Funded by the European Union.
+[doi:10.35489/bsg-igc-wp_2022/2](https://doi.org/10.35489/bsg-igc-wp_2022/2)
+
+[**[Download the PDF](enhancing-financial-position-cities-kampala.pdf)** (3.8 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/enhancing-financial-position-cities-evidence-kampala) &nbsp;·&nbsp; [French translation](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-kampala-ouganda)]{.fields}
+
+## Summary
+
+The city of Kampala in Uganda provides an illustrative example of how
+institutional and administrative reform, without widespread policy change, can
+generate substantial increases in municipal revenues. Through the
+implementation of more efficient digitalised systems, attracting higher
+capacity staff, and a focus on the 'citizen as a client', the city has managed
+to increase own-source revenues three-fold from UGX 30 billion (US\$8.2
+million) in 2010/11 to UGX 90 billion (US\$25 million) in 2018/19, as well as
+crowd in more central government and donor funds. These reforms were made
+possible by strong leadership, a political window to act, and strong support
+from development partners. What was striking was the administration's
+reflection that its most significant success was not in doing something new,
+but rather in doing its job as it is meant to be done. Furthermore, the reforms
+contributed to achieving an investment-grade credit rating in 2015, creating
+the potential for increased funding opportunities for large-scale investments
+in the future. This, coupled with recent regulatory change to remove the
+previously restrictive 10 per cent cap on borrowing, provides promising new
+avenues for attracting investments.
+
+However, a number of stakeholders noted concerns that, despite overcoming
+regulatory hurdles, the city is still not equipped with the capacity to
+develop bankable plans and projects. For development partners, the example of
+Kampala highlights the need for collaboration to build capacity, both in
+reforming systems and in designing implementable strategies and bankable
+projects worthy of external finance. However, concerns around the way
+development finance skews prioritisation of projects, as well as the
+difficulties in providing for ongoing maintenance which are often not
+accounted for in development partner investments, were also highlighted.
+
+## About the series
+
+This is one of five city case studies, on Dakar, Hargeisa, Kampala, Kisumu and
+Mzuzu, prepared for an initiative requested by the European Parliament and
+implemented by the European Commission and UN-Habitat, with support from the
+International Growth Centre. The initiative identified measures to help
+mobilise financing for urban development at all levels of government. My
+other case studies in the series are in the [paper archive](../index.qmd).
+
+## How to cite
+
+Delbridge, V., Haas, A., Harman, O., and Venables, A.J. (2022). *Enhancing the
+Financial Position of Cities: Evidence from Kampala*. Financing Sustainable
+Urban Development, Case Study 2. UN-Habitat and International Growth Centre.
+<https://doi.org/10.35489/bsg-igc-wp_2022/2>

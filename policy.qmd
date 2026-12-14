@@ -50,22 +50,22 @@ in French, Somali, Arabic or Hindi; ask if you need one.
 - **Enhancing the Financial Position of Cities: Evidence from Kampala** (2022)
   [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Haas, A., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
   [IGC and UN-Habitat case study. French translation available. [doi:10.35489/bsg-igc-wp_2022/2](https://doi.org/10.35489/bsg-igc-wp_2022/2)]{.venue}
-  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-kampala/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-kampala-ouganda)]{.links}
+  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-kampala/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-kampala-ouganda) [Archive copy](archive/enhancing-financial-position-cities-kampala/index.qmd)]{.links}
 
 - **Enhancing the Financial Position of Cities: Evidence from Dakar** (2022)
   [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Dia Sarr, K., Haas, A., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
   [IGC and UN-Habitat case study. French translation available. [doi:10.35489/bsg-igc-wp_2022/3](https://doi.org/10.35489/bsg-igc-wp_2022/3)]{.venue}
-  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-dakar/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-dakar)]{.links}
+  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-dakar/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-dakar) [Archive copy](archive/enhancing-financial-position-cities-dakar/index.qmd)]{.links}
 
 - **Enhancing the Financial Position of Cities: Evidence from Hargeisa** (2022)
-  [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Haas, A., [Venables, A.J.](https://tonyvenables.weebly.com/), and Yusuf, A.]{.authors}
+  [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Haas, A., Manwaring, P., [Venables, A.J.](https://tonyvenables.weebly.com/), and Yusuf, A.]{.authors}
   [IGC and UN-Habitat case study. French and Somali translations available. [doi:10.35489/bsg-igc-wp_2022/4](https://doi.org/10.35489/bsg-igc-wp_2022/4)]{.venue}
-  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-hargeisa/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-hargeisa-somaliland) [Somali](https://www.theigc.org/publications/xoojinta-booska-maaliyadeed-magaalooyinka-caddayn-laga-sameeyey-hargeysa)]{.links}
+  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-hargeisa/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-hargeisa-somaliland) [Somali](https://www.theigc.org/publications/xoojinta-booska-maaliyadeed-magaalooyinka-caddayn-laga-sameeyey-hargeysa) [Archive copy](archive/enhancing-financial-position-cities-hargeisa/index.qmd)]{.links}
 
 - **Enhancing the Financial Position of Cities: Evidence from Mzuzu** (2022)
-  [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Haas, A., Jangia, D., Manwaring, P., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
+  [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Haas, A., Jangia, D., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
   [IGC and UN-Habitat case study. French translation available. [doi:10.35489/bsg-igc-wp_2022/5](https://doi.org/10.35489/bsg-igc-wp_2022/5)]{.venue}
-  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-mzuzu/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-mzuzu-et-du-malawi)]{.links}
+  [[Report](https://www.theigc.org/publication/enhancing-the-financial-position-of-cities-evidence-from-mzuzu/) [French](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-mzuzu-et-du-malawi) [Archive copy](archive/enhancing-financial-position-cities-mzuzu/index.qmd)]{.links}
 
 - **Financing Sustainable Urban Development** (2021)
   [Contributing author]{.authors}

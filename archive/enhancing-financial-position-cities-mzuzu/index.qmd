@@ -1,0 +1,84 @@
+---
+title: "Enhancing the Financial Position of Cities: Evidence from Mzuzu"
+description: "How Mzuzu, Malawi's third largest city, raised realised revenues seven-fold between 2013 and 2018 with a simple property valuation system."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Victoria Delbridge
+    - Oliver Harman
+    - Dyson Jangia
+    - Astrid Haas
+    - Anthony J. Venables
+  issued: 2022-03-01
+  publisher: UN-Habitat and International Growth Centre
+  collection-title: Financing Sustainable Urban Development
+  number: "Case Study 5"
+  doi: 10.35489/bsg-igc-wp_2022/5
+  language: en
+  url: https://www.oliverharman.me/archive/enhancing-financial-position-cities-mzuzu/
+  pdf-url: https://www.oliverharman.me/archive/enhancing-financial-position-cities-mzuzu/enhancing-financial-position-cities-mzuzu.pdf
+  keyword: "municipal finance, property valuation, property tax, secondary cities, Mzuzu, Malawi"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/enhancing-financial-position-cities-mzuzu/">
+---
+
+[[Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Harman, O., Jangia, D., Haas, A., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
+
+*Financing Sustainable Urban Development*, Case Study 5. UN-Habitat and the
+International Growth Centre, March 2022. Funded by the European Union.
+[doi:10.35489/bsg-igc-wp_2022/5](https://doi.org/10.35489/bsg-igc-wp_2022/5)
+
+[**[Download the PDF](enhancing-financial-position-cities-mzuzu.pdf)** (0.6 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/enhancing-financial-position-cities-evidence-mzuzu) &nbsp;·&nbsp; [French translation](https://www.theigc.org/publications/renforcer-les-finances-municipales-lexperience-de-mzuzu-et-du-malawi)]{.fields}
+
+## Summary
+
+The case of Mzuzu illustrates how secondary cities, where revenues are often
+incredibly low and capacity is minimal, can innovate and lead the way on
+municipal finance reform. Mzuzu is Malawi's third largest city. The focus of
+this case study is a simple and fit-for capacity property valuation system that
+increased realised revenues seven-fold between 2013 and 2018: The Revenue
+Mobilisation Programme (REMOP). Although the programme was initially seen to be
+a success, several serious misgivings continue to inhibit further progress.
+These centre on legal barriers in the current property valuation process in
+Malawi. More broadly, issues such as revenue pilferage, lack of capacity for
+financial management, land ownership disputes between spheres of government,
+and national rural bias continue to prevent Mzuzu from achieving a sustainable
+financial position.
+
+For development partners, the example of Mzuzu provides a stark reminder of the
+vital importance of widespread stakeholder engagement and caution for legal
+obstacles in order to achieve sustainable project success. It also illustrates
+the potential of using smaller cities, with more flexibility and somewhat
+strong incentives for reform, as a useful starting point to trial new revenue
+enhancement innovations. The Development Fund for Local Authorities (DFLA), a
+special entity set up for small and low-cost loans to local governments in
+Malawi, also presents an interesting model for further exploration. By helping
+local authorities through the process of lending, they are building local
+government creditworthiness and enabling them to develop systems for future
+debt finance. Malawi's cities, being some of the poorest in the world and in a
+country with relatively low level of urbanisation, are still at the beginning
+of the development curve. This early stage brings numerous challenges that are
+yet to be faced as well as an enormous opportunity to learn from the mistakes
+and successes of other cities in similar contexts. The cities are still at the
+critical juncture where they can invest in the urban infrastructure essential
+for livability and productivity before mass settlement takes place.
+
+## About the series
+
+This is one of five city case studies, on Dakar, Hargeisa, Kampala, Kisumu and
+Mzuzu, prepared for an initiative requested by the European Parliament and
+implemented by the European Commission and UN-Habitat, with support from the
+International Growth Centre. The initiative identified measures to help
+mobilise financing for urban development at all levels of government. My
+other case studies in the series are in the [paper archive](../index.qmd).
+
+## How to cite
+
+Delbridge, V., Harman, O., Jangia, D., Haas, A., and Venables, A.J. (2022).
+*Enhancing the Financial Position of Cities: Evidence from Mzuzu*. Financing
+Sustainable Urban Development, Case Study 5. UN-Habitat and International
+Growth Centre. <https://doi.org/10.35489/bsg-igc-wp_2022/5>

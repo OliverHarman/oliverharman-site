@@ -1,0 +1,42 @@
+---
+title: "Paper archive"
+description: "Free copies of Oliver Harman's publicly funded reports and papers, starting with four city case studies on municipal finance for UN-Habitat and the International Growth Centre."
+---
+
+Each paper has its own page with a summary, the full text as a PDF and the
+details needed to cite it, and a link to the version held by its original
+publisher. More of my policy research will be added here, and the
+rest is listed on the [policy research page](../policy.qmd).
+
+## Financing Sustainable Urban Development case studies (2022)
+
+These are four of the five city case studies prepared for an initiative requested by the
+European Parliament and implemented by the European Commission and UN-Habitat,
+with support from the International Growth Centre. The work was funded by the
+European Union.
+
+::: {.pubs}
+- **Enhancing the Financial Position of Cities: Evidence from Kampala**
+  [Delbridge, V., Haas, A., Harman, O., and Venables, A.J.]{.authors}
+  [Case Study 2. UN-Habitat and International Growth Centre, March 2022]{.venue}
+  [How institutional and administrative reform, with little change in policy, tripled Kampala's own-source revenue between 2010/11 and 2018/19.]{.desc}
+  [[Summary and citation](enhancing-financial-position-cities-kampala/index.qmd) [PDF](enhancing-financial-position-cities-kampala/enhancing-financial-position-cities-kampala.pdf)]{.links}
+
+- **Enhancing the Financial Position of Cities: Evidence from Dakar**
+  [Delbridge, V., Dia Sarr, K., Harman, O., Haas, A., and Venables, A.J.]{.authors}
+  [Case Study 3. UN-Habitat and International Growth Centre, March 2022]{.venue}
+  [How Dakar prepared a US$40 million municipal bond, which national government halted by decree, and how the preparation improved the city's financial management and creditworthiness.]{.desc}
+  [[Summary and citation](enhancing-financial-position-cities-dakar/index.qmd) [PDF](enhancing-financial-position-cities-dakar/enhancing-financial-position-cities-dakar.pdf)]{.links}
+
+- **Enhancing the Financial Position of Cities: Evidence from Hargeisa**
+  [Delbridge, V., Harman, O., Yusuf, A., Manwaring, P., Haas, A., and Venables, A.J.]{.authors}
+  [Case Study 4. UN-Habitat and International Growth Centre, March 2022]{.venue}
+  [How Hargeisa raised municipal revenue in a fragile setting with a simple digitised accounting and billing system and an area-based property tax.]{.desc}
+  [[Summary and citation](enhancing-financial-position-cities-hargeisa/index.qmd) [PDF](enhancing-financial-position-cities-hargeisa/enhancing-financial-position-cities-hargeisa.pdf)]{.links}
+
+- **Enhancing the Financial Position of Cities: Evidence from Mzuzu**
+  [Delbridge, V., Harman, O., Jangia, D., Haas, A., and Venables, A.J.]{.authors}
+  [Case Study 5. UN-Habitat and International Growth Centre, March 2022]{.venue}
+  [How Mzuzu, Malawi's third largest city, raised realised revenues seven-fold between 2013 and 2018 with a simple property valuation system, and the legal barriers that held back further progress.]{.desc}
+  [[Summary and citation](enhancing-financial-position-cities-mzuzu/index.qmd) [PDF](enhancing-financial-position-cities-mzuzu/enhancing-financial-position-cities-mzuzu.pdf)]{.links}
+:::
