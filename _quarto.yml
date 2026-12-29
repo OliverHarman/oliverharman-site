@@ -29,6 +29,8 @@ website:
             text: Research overview
           - href: archive/index.qmd
             text: Paper archive
+          - href: urbanisation-development-conference.qmd
+            text: Urbanisation and Development Conference
           - href: green-global-value-chains.qmd
             text: "Book: Green Global Value Chains"
           - href: harnessing-global-value-chains.qmd

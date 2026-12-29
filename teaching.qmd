@@ -184,8 +184,8 @@ Feedback on the module as a whole, which is taught by a team of lecturers.
 - **IGC PhD Summer Placement** (2024–2025)
   [Co-creator and co-organiser. Addis Ababa (2024) and global (2025)]{.venue}
 
-- **Young Urban Economist Workshop** (2023–2025)
-  [Co-organiser. Early career researchers present to senior faculty at the 7th, 8th and 9th Urbanisation and Poverty Reduction Research Conferences, Washington DC and Cape Town]{.venue}
+- **[Young Urban Economist Workshop](urbanisation-development-conference.qmd#young-urban-economist-workshop)** (2023–2025)
+  [Co-organiser, and chair in 2024 and 2025. Early career researchers present to senior faculty at the 7th, 8th and 9th editions of the Urbanisation and Development Conference, Washington DC and Cape Town]{.venue}
 
 - **Freetown City Council MPP Summer Placement** (2021–2022)
   [Co-creator and co-organiser, with the Blavatnik School of Government and Freetown City Council, Sierra Leone]{.venue}

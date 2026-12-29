@@ -1,0 +1,91 @@
+---
+title: "Urbanisation and Development Conference"
+description: "The World Bank, George Washington University and International Growth Centre research conference on cities in developing countries, which I helped run from 2019 to 2025."
+---
+
+The Urbanisation and Development Conference brings academics and development
+practitioners together to discuss new research on cities in developing
+countries. The World Bank and George Washington University started the series
+in 2013 as the Urbanisation and Poverty Reduction Research Conference. The
+International Growth Centre joined as a host in 2017, and the 9th edition, held
+in Cape Town in 2025, was the first to be called the Urbanisation and
+Development Conference.
+
+Recent editions have run over two days. Mayors and ministers join academic
+economists in the policy sessions and keynote debates, and the research
+sessions and the Young Urban Economist Workshop give space to new papers.
+
+I worked on four editions for the IGC's
+[Cities that Work](https://www.theigc.org/initiatives/cities-work) initiative.
+In 2019 I organised the IGC's workshop for policymakers and researchers, held
+on the day after the conference. From 2023 to 2025 I was on the organising
+committee with [Victoria Delbridge](https://www.theigc.org/people/victoria-delbridge)
+at the IGC, Harris Selod at the World Bank, and
+[Remi Jedwab](https://www.remijedwab.com/) and Tanner Regan at George
+Washington University. I also co-organised the
+[Young Urban Economist Workshop](#young-urban-economist-workshop), which I
+chaired in 2024 and 2025.
+
+## Editions
+
+::: {.pubs}
+- **9th: Urban Economics in Action: Addressing African Cities' Challenges**
+  [Cape Town Civic Centre, 11–12 June 2025. Hosted by the World Bank, George Washington University, the IGC and the City of Cape Town]{.venue}
+  [It was the first edition with a regional focus on Africa. Geordin Hill-Lewis, Mayor of Cape Town, and Edward Glaeser spoke in the opening session, and Matthew Turner and Kelsey Jack gave the keynote, "Infrastructure, the Backbone of the City". The research sessions covered transport, firms, urban expansion, land and housing, infrastructure and migration. A winter school on urban and regional economics in Africa, which I helped organise, ran on the two days before. I was on the organising committee and chaired the Young Urban Economist Workshop.]{.desc}
+  [[IGC event page](https://www.theigc.org/events/9th-urbanization-and-development-conference) [World Bank event page and agenda](https://www.worldbank.org/en/events/2025/06/11/9th-urbanization-and-development-conference) [Videos](https://www.youtube.com/playlist?list=PL2gnsP0zo0wfeQ0QTwwcXB75bXVDpeFZP) [Winter school](https://www.theigc.org/events/winter-school-urban-and-regional-economics-africa)]{.links}
+
+- **8th: Urban Expansion and the Future Spatial Organisation of Cities**
+  [World Bank, Washington DC, 7–8 March 2024. Hosted by the World Bank, George Washington University, the IGC and the Millennium Challenge Corporation]{.venue}
+  [Yvonne Aki-Sawyerr, Mayor of Freetown, spoke in the opening session and in a policy session on planning in African cities with Charles Hinga, Kenya's Principal Secretary for Housing and Urban Development. Gilles Duranton gave the keynote, "The Promises, Problems, and Policy Pitfalls of Urban Development", and Stephen Redding, Nick Tsivanidis and Roman Zarate led a workshop on using quantitative spatial models for policy. I was on the organising committee and chaired the Young Urban Economist Workshop, where Edward Glaeser gave the keynote.]{.desc}
+  [[IGC event page](https://www.theigc.org/events/8th-urbanisation-and-poverty-reduction-conference) [World Bank event page and agenda](https://www.worldbank.org/en/events/2024/03/07/8th-urbanization-and-poverty-reduction-research-conference) [Videos](https://www.youtube.com/playlist?list=PL2gnsP0zo0wd-e6N10GTEaxWjl_ysNP4I)]{.links}
+
+- **7th: Climate Change and Sustainable Cities**
+  [Washington DC, 30–31 January 2023. Hosted by the World Bank, George Washington University and the IGC]{.venue}
+  [Michael Greenstone gave the keynote, "Global and Local Damages from Climate Change: Magnifying Existing Inequalities", and debated it with Maureen Cropper, Edward Glaeser and policymakers from Ghana and Pakistan. The sessions covered climate-induced migration, city resilience to climate change and mitigation. On the second day, six young scholars presented at the Young Urban Economist Workshop, where Gilles Duranton gave the keynote. I was on the organising committee.]{.desc}
+  [[IGC event page](https://www.theigc.org/events/7th-urbanisation-and-poverty-reduction-research-conference) [World Bank event page and agenda](https://www.worldbank.org/en/events/2023/01/30/7th-urbanization-and-poverty-reduction-research-conference) [Videos](https://www.youtube.com/playlist?list=PL2gnsP0zo0wfFQGtcz4mL3AszoTmJrpow)]{.links}
+
+- **6th: People, Markets and Cities**
+  [World Bank, Washington DC, 9–10 September 2019. Hosted by the World Bank, George Washington University and the Inter-American Development Bank, with the IGC]{.venue}
+  [Leah Platt Boustan gave the keynote, "Moving to Opportunity in the Developing World". Diego Puga, Edward Glaeser and Matthew Kahn gave short keynotes on skills, informal markets and access in cities, and the opening panel included Felipe Alessandri, Mayor of Santiago de Chile, and Anthony Venables. On the following day I organised the IGC's workshop for policymakers and researchers, "Leveraging new data for better urban policies", on urban planning and traffic management, with officials from Cape Town, Amman, Lagos and Kampala.]{.desc}
+  [[IGC event page](https://www.theigc.org/events/6th-urbanization-and-poverty-reduction-research-conference) [World Bank event page and agenda](http://worldbank.org/en/events/2019/05/02/6th-urbanization-and-poverty-reduction-research-conference) [Opening session](https://live.worldbank.org/6th-urbanization-and-poverty-reduction-conference)]{.links}
+:::
+
+## Young Urban Economist Workshop {#young-urban-economist-workshop}
+
+The Young Urban Economist Workshop gives young scholars a session of their own
+at the conference. They are chosen through the conference's international call
+for papers, and each receives feedback on their paper from senior economists,
+in recent years the conference's keynote speakers. For the 2024 edition, the
+organisers also funded travel and accommodation for selected young scholars and
+for selected scholars from developing countries.
+
+<details class="more">
+<summary>Presenters, 2023 to 2025</summary>
+
+Affiliations are as listed in each year's programme.
+
+**2025, Cape Town.** Feedback from Edward Glaeser, Kelsey Jack and Matthew Turner.
+
+- Moses Mwale (University of Johannesburg), *Forecasting Road-Based Public Transport Needs of Developing Cities: A Case of Lusaka City*
+- Tsepang Khumalo (Stellenbosch University), *Formal Housing and Mental Health in South Africa*
+- Tankiso Lefeta (Stellenbosch University), *The Effect of a Public Housing Subsidy Programme on Child Development among Low-income Households in South Africa*
+- Cassandra Cole (Harvard University), *Pricing and In-Kind Transfers in Environmental Crisis: Evidence from Cape Town, South Africa*
+- Oluchi Mbonu (Harvard University), *Market Segmentation and Coordination Costs: Evidence from Johannesburg's Minibus Networks*
+
+**2024, Washington DC.** Keynote by Edward Glaeser, *Cities, Infrastructure, and Government Capacity*.
+
+- Ronak Jain (Harvard University), *Entrepreneur of Emotions: Evidence from Street Vending in India*
+- Stefan Leeffers (UCL), *It Will Rain: The Effect of Information on Flood Preparedness in Urban Mozambique*
+- Fabiola Alba-Vivar (Columbia University), *Opportunity Bound: Transport and Access to College in a Megacity*
+- Olivia Bordeu (Chicago Booth), *Commuting Infrastructure in Fragmented Cities*
+
+**2023, Washington DC.** Chaired by Edward Glaeser and Gilles Duranton, with a keynote by Duranton, *New Frontiers in Urban Economics Research*.
+
+- Allan Hsiao (Princeton University), *Sea Level Rise and Urban Adaptation in Jakarta*
+- Nicklas Nordfors (Stockholm University), *Urbanization at Risk: Urban Growth, Flood Risk and Climate Variability*
+- Pedro H. Maia (FGV/EPGE), *The Commuting Costs of High Intensity Rains: Evidence from Rio de Janeiro*
+- Jeanne Sorin (University of Chicago), *Searching for Customers, Finding Pollution*
+- Radine Rafols (Syracuse University), *Economic Consequences of Climate Change: Evidence from the Philippines*
+- Shunsuke Tsuda (Brown University), *Human and Nature: Economies of Density and Conservation in the Amazon Rainforest*
+
+</details>
