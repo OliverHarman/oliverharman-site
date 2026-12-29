@@ -12,19 +12,24 @@ IGC blog.
 ::: {.pubs}
 - **[Can we solve the climate crisis under capitalism?](https://blogs.lse.ac.uk/lsereviewofbooks/2026/11/09/cop-31-can-we-solve-the-climate-crisis-under-capitalism-nick-stern-robert-falkner-giulia-leonelli-laurie-parsons-riccardo-crescenzi-oliver-harman/)**
   [LSE Review of Books, with Riccardo Crescenzi. A COP31 feature with contributions from Nicholas Stern, Giulia Claudia Leonelli, Laurie Parsons and Robert Falkner]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[From harnessing GVCs to green GVCs: The last chapter became the first](https://www.regionalstudies.org/news/from-harnessing-gvcs-to-green-gvcs-the-last-chapter-became-the-first/)**
   [Regional Studies Association, with Riccardo Crescenzi. On how the final chapter of *Harnessing Global Value Chains for Regional Development* became the starting point for the new book]{.venue}
+  [**Based on:** [*Harnessing Global Value Chains for Regional Development*](harnessing-global-value-chains.qmd) and [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[Green investment in Africa is larger — and more concentrated — than statistics show](https://www.theigc.org/blogs/green-foreign-direct-investment-africa)**
   [IGC blog, on behalf of Juan Alvarez-Vilanova, Riccardo Crescenzi, James Hayward, Christian Lippitsch and Till Meissner]{.venue}
+  [**Based on:** the working paper [*Green Foreign Direct Investment in Africa*](research.qmd#working-papers)]{.media}
 
 - **[Why must a pear cross three continents before reaching a lunchbox?](https://www.lse.ac.uk/Events/LSE-Festival/2026/LF26-Holdingpowerfultoaccount-foodmiles.pdf)**
   [Exhibition panel, with Riccardo Crescenzi, in *How to save the planet*, the LSE Festival exhibition]{.venue}
   [[About the exhibition](https://www.lse.ac.uk/events/lse-festival/2026/lse-festival-exhibition)]{.links}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[Made in Britain, or designed in Britain? What Port Talbot teaches us about the green economy](https://blogs.lse.ac.uk/businessreview/2026/06/13/made-in-britain-or-designed-in-britain-what-port-talbot-teaches-us-about-the-green-economy/)**
   [LSE Business Review, with Riccardo Crescenzi]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 :::
 
 ## 2025
@@ -33,15 +38,19 @@ IGC blog.
 - **[From 4 to 54: Hits and misses in India's waste reforms](https://www.ideasforindia.in/topics/environment/from-4-to-54-hits-and-misses-in-india-s-waste-reforms)**
   [Ideas for India]{.venue}
   [[Hindi](https://www.ideasforindia.in/topics/environment/from-4-to-54-hits-and-misses-in-india-s-waste-reforms-hindi)]{.links}
+  [**Based on:** [*Creating Cleaner Cities*](archive/creating-cleaner-cities-solid-waste-management/index.qmd) and the toolkit [*Policy Options for Solid Waste Management*](archive/policy-options-solid-waste-management-toolkit/index.qmd)]{.media}
 
 - **[Creating cleaner cities: Sustainable strategies for urban waste management](https://www.theigc.org/blogs/cleaner-cities-urban-waste-management)**
   [IGC blog, with Erin Spence]{.venue}
+  [**Based on:** [*Creating Cleaner Cities*](archive/creating-cleaner-cities-solid-waste-management/index.qmd) and the toolkit [*Policy Options for Solid Waste Management*](archive/policy-options-solid-waste-management-toolkit/index.qmd)]{.media}
 
 - **[Politics of trash: How waste management can build trust in cities](https://www.theigc.org/blogs/politics-trash-waste-management-trust-cities)**
   [IGC blog, with Victoria Delbridge]{.venue}
+  [**Based on:** [*Creating Cleaner Cities*](archive/creating-cleaner-cities-solid-waste-management/index.qmd) and the toolkit [*Policy Options for Solid Waste Management*](archive/policy-options-solid-waste-management-toolkit/index.qmd)]{.media}
 
 - **[What's in the bin? Cities' waste data can guide smarter decisions](https://www.theigc.org/blogs/whats-in-the-bin-cities-waste-data)**
   [IGC blog, with Victoria Delbridge]{.venue}
+  [**Based on:** [*Creating Cleaner Cities*](archive/creating-cleaner-cities-solid-waste-management/index.qmd) and the toolkit [*Policy Options for Solid Waste Management*](archive/policy-options-solid-waste-management-toolkit/index.qmd)]{.media}
 :::
 
 ## 2023
@@ -50,19 +59,24 @@ IGC blog.
 - **[Green global value chains for sustainable regional development](https://www.regionalstudies.org/rsa-blog/blog2023sss24651/)**
   [Regional Studies Association blog, with Riccardo Crescenzi]{.venue}
   [[Republished on the LSE GILD blog](https://blogs.lse.ac.uk/gild/2024/03/19/green-global-value-chains-for-sustainable-regional-development/)]{.links}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[How developing countries can embrace change and reap opportunities from sustainable urbanisation](https://www.weforum.org/agenda/2023/09/sustainable-urbanisation-in-developing-countries-adjusting-to-changing-opportunities/)**
   [World Economic Forum, with Victoria Delbridge and Juliana Oliveira-Cunha]{.venue}
   [[Spanish](https://es.weforum.org/stories/forum-institutional/asi-es-como-los-paises-en-desarrollo-pueden-equilibrar-crecimiento-con-urbanizacion-sostenible/)]{.links}
+  [**Based on:** the briefs [*Cities as Places to Live*](archive/sustainable-urbanisation-cities-places-to-live/index.qmd) and [*Cities as Places to Innovate, Trade and Work*](archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/index.qmd)]{.media}
 
 - **[Leveraging opportunities from global value chains for regional development](https://www.lse.ac.uk/research/research-for-the-world/economics/leveraging-global-value-chains)**
   [LSE Research for the World, with Riccardo Crescenzi]{.venue}
+  [**Based on:** [*Harnessing Global Value Chains for Regional Development*](harnessing-global-value-chains.qmd)]{.media}
 
 - **[Public policy considerations for climbing global value chains in Asia](https://www.hinrichfoundation.com/research/article/fdi/public-policy-considerations-for-climbing-global-value-chains-in-asia)**
   [Hinrich Foundation, with Riccardo Crescenzi]{.venue}
+  [**Based on:** the Hinrich Foundation white paper [*Climbing Up Global Value Chains: Leveraging FDI for Economic Development*](https://www.hinrichfoundation.com/research/wp/fdi/global-value-chains-gvc-foreign-direct-investment-fdi-economic-development)]{.media}
 
 - **[Quantifying sustainable urbanisation pathways in developing country cities](https://www.theigc.org/blogs/quantifying-sustainable-urbanisation-pathways-developing-country-cities)**
   [IGC blog]{.venue}
+  [**Based on:** the briefs [*Cities as Places to Live*](archive/sustainable-urbanisation-cities-places-to-live/index.qmd) and [*Cities as Places to Innovate, Trade and Work*](archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/index.qmd)]{.media}
 :::
 
 ## 2022
@@ -73,12 +87,14 @@ IGC blog.
 
 - **[Multiple pathways to upgrading in global value chains in Asia](https://www.hinrichfoundation.com/research/article/fdi/upgrading-global-value-chains-gvc-in-asia)**
   [Hinrich Foundation, with Riccardo Crescenzi]{.venue}
+  [**Based on:** the Hinrich Foundation white paper [*Climbing Up Global Value Chains: Leveraging FDI for Economic Development*](https://www.hinrichfoundation.com/research/wp/fdi/global-value-chains-gvc-foreign-direct-investment-fdi-economic-development)]{.media}
 
 - **[The role of inter-governmental transfers in financing Africa's cities](https://www.theigc.org/blog/the-role-of-inter-governmental-transfers-in-financing-africas-cities/)**
   [IGC blog]{.venue}
 
 - **[Barriers for women in economics: A review of recent findings](https://www.theigc.org/blog/barriers-for-women-in-economics-a-review-of-recent-findings/)**
   [IGC blog, with Ondine Berland and Ninon Moreau-Kastler]{.venue}
+  [**Based on:** [*Unequal Progress and Barriers for Women in Economics*](research.qmd#articles), in *Reviews of Economic Literature*]{.media}
 :::
 
 ## 2021
@@ -87,6 +103,7 @@ IGC blog.
 - **[Learning from Lagos](https://www.thinkglobalhealth.org/article/learning-lagos)**
   [Think Global Health, with Siobhan McDonough]{.venue}
   [[Republished by the IGC](https://www.theigc.org/blog/learning-from-lagos/)]{.links}
+  [**Based on:** [*The BRT and the Danfo: A Case Study of Lagos' Transport Reforms from 1999-2019*](archive/brt-and-danfo-lagos-transport-reforms/index.qmd)]{.media}
 
 - **[Intermediate cities and climate action: Driving change through urban land use and governance](https://oecd-development-matters.org/2021/09/09/intermediate-cities-and-climate-action-driving-change-through-urban-land-use-and-governance/)**
   [OECD Development Matters]{.venue}
@@ -116,6 +133,7 @@ IGC blog.
 
 - **[Tendering trash: Lessons in urban waste management from Indian cities](https://www.theigc.org/blog/tendering-trash-lessons-in-urban-waste-management-from-indian-cities/)**
   [IGC blog, with Sidharth Santhosh]{.venue}
+  [**Based on:** [*Creating Cleaner Cities*](archive/creating-cleaner-cities-solid-waste-management/index.qmd) and the toolkit [*Policy Options for Solid Waste Management*](archive/policy-options-solid-waste-management-toolkit/index.qmd)]{.media}
 
 - **[Urbanisation in fragile societies: Thinking about Kabul](https://www.urbanet.info/urbanisation-in-fragile-societies-kabul/)**
   [Urbanet, with Freshta Karim, Shoaib Rahim and Shahrukh Wani]{.venue}
@@ -155,34 +173,43 @@ IGC blog.
 ::: {.pubs}
 - **[Green industrial policy: balancing national goals and global integration](https://www.youtube.com/watch?v=Q4jl9RzZLRU&t=1950s)**
   [LSE Festival panel, with Anna Valero, David Willetts and Louise Hellem, chaired by Riccardo Crescenzi. My contribution starts at 32:30]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[Should we still care about net zero?](https://www.lse.ac.uk/lse-player/should-we-still-care-about-net-zero)**
   [LSE iQ podcast, with Anna Valero, Akshat Rathi and Riccardo Crescenzi]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[Sustainability in a fragmented world: Rethinking regional development through green global value chains](https://www.youtube.com/watch?v=Vlg8Ty7w7tQ)**
   [Regional Studies Association]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[What are global value chains and why they matter for economic and regional development](https://www.youtube.com/watch?v=_sY8nbtDTTY)**
   [LSE Research]{.venue}
+  [**Based on:** [*Harnessing Global Value Chains for Regional Development*](harnessing-global-value-chains.qmd)]{.media}
 
 - **[Global value chains](https://www.youtube.com/watch?v=l90ZD9Hg0Yw)**
   [Ideas Untrapped]{.venue}
 
 - **Governance Uncovered**
   [Podcast of the Governance and Local Development Institute, University of Gothenburg, on *Harnessing Global Value Chains for Regional Development* and its application]{.venue}
+  [**Based on:** [*Harnessing Global Value Chains for Regional Development*](harnessing-global-value-chains.qmd)]{.media}
 
 - **[Resilient Ethiopia: Resilient cities](https://www.youtube.com/watch?v=X0LCDXsA8qc)**
   [International Growth Centre. Chair, Technical Session II]{.venue}
 
 - **[Green global value chains for sustainable regional development](https://www.youtube.com/watch?v=sNRER6fGE9c)**
   [Opening plenary, Regional Studies Association Summer Conference 2023]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 
 - **[Global value chains for regional development](https://www.youtube.com/watch?v=fIFIfQ4JgoQ)**
   [Book launch, LSE, with Riccardo Crescenzi]{.venue}
+  [**Based on:** [*Harnessing Global Value Chains for Regional Development*](harnessing-global-value-chains.qmd)]{.media}
 
 - **[Why cities matter for growth](https://www.youtube.com/watch?v=WoMAZQbBqDU)**
   [International Growth Centre]{.venue}
+  [**Based on:** the briefs [*Cities as Places to Live*](archive/sustainable-urbanisation-cities-places-to-live/index.qmd) and [*Cities as Places to Innovate, Trade and Work*](archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/index.qmd)]{.media}
 
 - **Green global value chains for sustainable development**
   [Econ Films]{.venue}
+  [**Based on:** [*Green Global Value Chains for Sustainable Development*](green-global-value-chains.qmd)]{.media}
 :::

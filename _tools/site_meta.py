@@ -6,6 +6,7 @@
    (Report, built from the page's own citation_* tags).
 2. Writes llms.txt at the site root, a plain-text guide to the site for AI tools
    (https://llmstxt.org), built from the rendered pages' titles and descriptions.
+3. Gives every page a canonical address and makes the sitemap list the same addresses.
 
 The facts below repeat what the pages say. When a page changes (a new edition, a
 new ISBN, a new job title), change it here too. Pages held back from the live site
@@ -280,6 +281,37 @@ if home.exists():
     if fixed != home_html:
         home.write_text(fixed, encoding="utf-8")
 
+# Canonical addresses. GitHub Pages serves each page at more than one address
+# (/research and /research.html; /archive/x/ and /archive/x/index.html). Each page
+# names one of them, and the sitemap lists the same one, so search engines do not
+# split a page's ranking between copies. A folder's index page is named by the folder.
+def canonical_url(rel):
+    if rel == "index.html":
+        return SITE
+    if rel.endswith("/index.html"):
+        return SITE + rel[: -len("index.html")]
+    return SITE + rel
+
+
+for page in sorted(OUT.rglob("*.html")):
+    rel = page.relative_to(OUT).as_posix()
+    if rel.startswith("site_libs/") or rel in HELD_BACK:
+        continue
+    page_html = read(page)
+    if 'rel="canonical"' in page_html:
+        continue
+    tag = '<link rel="canonical" href="' + canonical_url(rel) + '">'
+    page.write_text(page_html.replace("</head>", tag + "\n</head>", 1), encoding="utf-8")
+
+sitemap = OUT / "sitemap.xml"
+if sitemap.exists():
+    xml = read(sitemap)
+    fixed = re.sub(r"<url>\s*<loc>" + re.escape(SITE) + r"(?:" + "|".join(map(re.escape, HELD_BACK)) +
+                   r")</loc>.*?</url>\s*", "", xml, flags=re.S)
+    fixed = re.sub(r"(<loc>" + re.escape(SITE) + r"(?:[^<]*/)?)index\.html</loc>", r"\1</loc>", fixed)
+    if fixed != xml:
+        sitemap.write_text(fixed, encoding="utf-8")
+
 # 1. Structured data
 add_jsonld(OUT / "index.html", HOME)
 add_jsonld(OUT / "green-global-value-chains.html", [GGVC])
@@ -306,9 +338,7 @@ def entry(rel, label=None, extra=""):
     if rel in HELD_BACK or not path.exists():
         return None
     page_html = read(path)
-    url = SITE + ("" if rel == "index.html" else rel)
-    if rel.endswith("/index.html") and rel != "archive/index.html":
-        url = SITE + rel[: -len("index.html")]
+    url = canonical_url(rel)
     desc = metas(page_html).get("description", [""])[0]
     line = "- [" + (label or page_title(page_html)) + "](" + url + ")"
     if desc:
