@@ -59,6 +59,16 @@ European Union.
   [[Summary and citation](urban-property-taxes-pakistan-punjab/index.qmd) [PDF](urban-property-taxes-pakistan-punjab/urban-property-taxes-pakistan-punjab.pdf)]{.links}
 :::
 
+## Global value chains and local development
+
+::: {.pubs}
+- **Move on Up! Building, Embedding and Reshaping Global Value Chains Through Investment Flows: Insights for Regional Innovation Policies**
+  [Crescenzi, R., and Harman, O., with Arnold, D.]{.authors}
+  [Background paper, OECD and European Commission workshop series *Broadening Innovation Policy: New Insights for Regions and Cities*. OECD, Paris, 2018]{.venue}
+  [How regions can build, embed and reshape global value chains through foreign investment, and what this means for regional innovation policy.]{.desc}
+  [[Summary and citation](move-on-up-global-value-chains-investment-flows/index.qmd) [PDF](move-on-up-global-value-chains-investment-flows/move-on-up-global-value-chains-investment-flows.pdf)]{.links}
+:::
+
 ## Sustainability and climate
 
 ::: {.pubs}
@@ -85,6 +95,12 @@ European Union.
   [IGC Growth Brief. International Growth Centre, October 2022]{.venue}
   [How density, access to public services and today's infrastructure choices shape the climate resilience and liveability of cities in developing countries.]{.desc}
   [[Summary and citation](sustainable-urbanisation-cities-places-to-live/index.qmd) [PDF](sustainable-urbanisation-cities-places-to-live/sustainable-urbanisation-cities-places-to-live.pdf)]{.links}
+
+- **Embedding Resilience: City Responses to Acute Shocks and Chronic Stresses**
+  [Collier, P., Glaeser, E., Venables, A.J., and Harman, O.]{.authors}
+  [Global Future Cities Policy Framing Paper. UN-Habitat, November 2018]{.venue}
+  [How middle-income cities can build resilience to acute shocks and chronic stresses, from disaster preparedness and regulation to long-run planning and finance.]{.desc}
+  [[Summary and citation](embedding-resilience-city-responses-shocks-stresses/index.qmd) [PDF](embedding-resilience-city-responses-shocks-stresses/embedding-resilience-city-responses-shocks-stresses.pdf)]{.links}
 :::
 
 ## Cities, transport and migration
@@ -101,4 +117,31 @@ European Union.
   [IGC Cities that Work Case Study. International Growth Centre, October 2019]{.venue}
   [How Lagos opened Africa's first bus rapid transit system in 2008, and what its transport reforms from 1999 to 2019 offer other cities.]{.desc}
   [[Summary and citation](brt-and-danfo-lagos-transport-reforms/index.qmd) [PDF](brt-and-danfo-lagos-transport-reforms/brt-and-danfo-lagos-transport-reforms.pdf)]{.links}
+
+- **Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions**
+  [Collier, P., Glaeser, E., Venables, A.J., Delbridge, V., Harman, O., and Blake, M.]{.authors}
+  [Global Future Cities Policy Framing Paper. UN-Habitat, November 2018]{.venue}
+  [Best practice for measuring the economic impact of transport, land-use planning and resilience interventions in cities, and the research gaps the programme could fill.]{.desc}
+  [[Summary and citation](assessment-framework-economic-success-cities/index.qmd) [PDF](assessment-framework-economic-success-cities/assessment-framework-economic-success-cities.pdf)]{.links}
+:::
+
+## Free to read elsewhere
+
+These papers are free to read on their publishers' websites.
+
+::: {.pubs}
+- **Climbing Up Global Value Chains: Leveraging FDI for Economic Development**
+  [Crescenzi, R., and Harman, O.]{.authors}
+  [Hinrich Foundation White Paper, 2022]{.venue}
+  [[Paper](https://www.hinrichfoundation.com/research/wp/fdi/global-value-chains-gvc-foreign-direct-investment-fdi-economic-development)]{.links}
+
+- **From Local Regions in the EU to Those in Ukraine (and Back Again): How FDI and Global Value Chains Tie Our Local Economies Together**
+  [Crescenzi, R., and Harman, O.]{.authors}
+  [Chapter 24 in Gorodnichenko, Y., and Rashkovan, V. (eds), *Supporting Ukraine: More Critical Than Ever*. CEPR Press, 2023]{.venue}
+  [[Chapter](https://cepr.org/system/files/publication-files/182384-supporting_ukraine_more_critical_than_ever.pdf#page=118)]{.links}
+
+- **A Policy Framework for Infrastructure Development and Global Value Chains**
+  [Crescenzi, R., and Harman, O.]{.authors}
+  [Chapter 6 in *Asian Infrastructure Finance 2021: Sustaining Global Value Chains*. Asian Infrastructure Investment Bank, 2021]{.venue}
+  [[Chapter](https://www.aiib.org/en/news-events/asian-infrastructure-finance/_common/pdf/AIIB-Asian-Infrastructure-Finance-2021.pdf#page=74)]{.links}
 :::

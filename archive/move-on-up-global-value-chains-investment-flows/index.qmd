@@ -1,0 +1,89 @@
+---
+title: "Move on Up! Building, Embedding and Reshaping Global Value Chains Through Investment Flows: Insights for Regional Innovation Policies"
+description: "How regions can build, embed and reshape global value chains through foreign investment, and what this means for regional innovation policy."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Riccardo Crescenzi
+    - Oliver Harman
+    - David Arnold
+  issued: 2018
+  publisher: OECD
+  collection-title: "Background paper, OECD/EC workshop series Broadening Innovation Policy: New Insights for Regions and Cities"
+  language: en
+  url: https://www.oliverharman.me/archive/move-on-up-global-value-chains-investment-flows/
+  pdf-url: https://www.oliverharman.me/archive/move-on-up-global-value-chains-investment-flows/move-on-up-global-value-chains-investment-flows.pdf
+  keyword: "global value chains, foreign direct investment, regional innovation policy, smart specialisation, regions"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/move-on-up-global-value-chains-investment-flows/">
+---
+
+[[Crescenzi, R.](https://www.lse.ac.uk/geography-and-environment/people/academic-staff/riccardo-crescenzi), and Harman, O., with Arnold, D.]{.authors}
+
+Background paper for the OECD and European Commission workshop series *Broadening Innovation Policy: New Insights for Regions and Cities*. OECD, Paris, 2018.
+
+[**[Download the PDF](move-on-up-global-value-chains-investment-flows.pdf)** (2.2 MB)]{.fields}
+
+## Summary
+
+The following paper looks at global value chains (GVCs) and global investment
+flows (GIFs). It focuses on how they both can be leveraged for innovation at the
+sub-national regional level. Particularly its attention is on how regions can
+build, embed and reshape GVCs to their local enhancement.
+
+The paper's chosen approach is three-fold. First, it critically reviews different
+streams of research in order to identify key definitions and conceptual
+foundations for the analysis of the link between GVCs, GIFs and innovation at the
+sub-national and local level. Second, it offers new conceptualisations and
+critical insights on the regional drivers and impacts of global connectivity,
+bridging macro-international and micro-firm level approaches. Third, it aims to
+review empirical evidence and available policy evaluation in order to highlight
+what works (and what does not) when these concepts are leveraged to shape public
+policies with special reference to less developed regions.
+
+The paper aims to contribute to wider discussions on smart specialisation
+strategies and in particular on the role regional governments can play in leading
+the co-creation and capture of value opportunities.
+
+The method taken is one of drawing specific links from the GVC, through the
+governance framework of the Multinational Enterprise (MNE) and its coordinating
+and controlling arm of Foreign Direct Investment (FDI). Through this conceptual
+framework, some key actionable lessons can be utilised by regional decision
+makers. The approach extends to a desire to change the paradigm in regional
+thinking. Rather than directing FDI into sectors of choice, the changing paradigm
+will mean regional decision makers should be steering these GIFs into value added
+task driven activities within sectors.
+
+The wider lesson that the academic frontier literature on GVCs and innovation
+policy for regions shows is that connectivity is key. This is both in terms of
+firms building connectivity to the GVC in their home region and firms building
+connectivity to the GVC in a foreign region. Putting up walls and retreating into
+domestic markets will not make regions better off. Evidence-based cautious
+openness and internationalisation is important.
+
+## About the workshop series
+
+This paper was prepared as a background document for an OECD/EC high-level
+expert workshop on "Building, embedding and reshaping global value chains" held
+on 21 September 2018 at the OECD Headquarters in Paris, France. It sets a basis
+for reflection and discussion. The opinions expressed and arguments employed
+herein do not necessarily reflect the official views of the OECD or of its member
+countries, or of the European Union. The opinions expressed and arguments
+employed are those of the authors.
+
+The workshop is part of a five-part workshop series in the context of an OECD/EC
+project on "Broadening innovation policy: New insights for regions and cities".
+The outcome of the workshops supports the work of the OECD Regional Development
+Policy Committee and its mandate to promote the design and implementation of
+policies that are adapted to the relevant territorial scales or geographies, and
+that focus on the main factors that sustain the competitive advantages of regions
+and cities.
+
+## How to cite
+
+Crescenzi, R., and Harman, O., with Arnold, D. (2018). *Move on Up! Building, Embedding and Reshaping Global Value Chains Through Investment Flows: Insights for Regional Innovation Policies*. Background paper for an OECD/EC workshop on 21 September 2018 within the workshop series *Broadening Innovation Policy: New Insights for Regions and Cities*, Paris.
+<https://www.oliverharman.me/archive/move-on-up-global-value-chains-investment-flows/>

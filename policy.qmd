@@ -115,7 +115,7 @@ in French, Somali, Arabic or Hindi; ask if you need one.
 - **Move on Up! Building, Embedding and Reshaping Global Value Chains Through Investment Flows: Insights for Regional Innovation Policies** (2018)
   [With [Crescenzi, R.](https://www.lse.ac.uk/geography-and-environment/people/academic-staff/riccardo-crescenzi), and Arnold, D.]{.authors}
   [Background paper, OECD and European Commission workshop series *Broadening Innovation Policy: New Insights for Regions and Cities*]{.venue}
-  [[Paper](https://www.oecd.org/cfe/regionaldevelopment/CrescenziHarman%282018%29MoveOnUp.pdf)]{.links}
+  [[Archive copy](archive/move-on-up-global-value-chains-investment-flows/index.qmd)]{.links}
 :::
 
 The book and book chapters on this theme are listed under [research](research.qmd).
@@ -150,7 +150,7 @@ The book and book chapters on this theme are listed under [research](research.qm
 - **Embedding Resilience: City Responses to Acute Shocks and Chronic Stresses** (2018)
   [With Collier, P., Glaeser, E., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
   [Global Future Cities Policy Framing Paper]{.venue}
-  [[Paper](https://www.globalfuturecities.org/node/168)]{.links}
+  [[Paper](https://www.globalfuturecities.org/node/168) [Archive copy](archive/embedding-resilience-city-responses-shocks-stresses/index.qmd)]{.links}
 
 - **Innovation, Growth and the Environment**
   [Contributor]{.authors}
@@ -174,8 +174,8 @@ The book and book chapters on this theme are listed under [research](research.qm
 
 - **Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions** (2018)
   [With Blake, M., Collier, P., [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Glaeser, E., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
-  [Global Future Cities Policy Paper]{.venue}
-  [[Paper](https://www.globalfuturecities.org/node/171)]{.links}
+  [Global Future Cities Policy Framing Paper]{.venue}
+  [[Paper](https://www.globalfuturecities.org/node/171) [Archive copy](archive/assessment-framework-economic-success-cities/index.qmd)]{.links}
 :::
 
 ## Government of Guyana

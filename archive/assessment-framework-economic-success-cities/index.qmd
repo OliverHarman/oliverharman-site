@@ -1,0 +1,78 @@
+---
+title: "Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions"
+description: "Best practice for measuring the economic impact of transport, land-use planning and resilience interventions in cities, and the research gaps the programme could fill."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Paul Collier
+    - Edward Glaeser
+    - Anthony J. Venables
+    - Victoria Delbridge
+    - Oliver Harman
+    - Michael Blake
+  issued: 2018-11-01
+  publisher: UN-Habitat
+  collection-title: "Global Future Cities Policy Framing Paper"
+  language: en
+  url: https://www.oliverharman.me/archive/assessment-framework-economic-success-cities/
+  pdf-url: https://www.oliverharman.me/archive/assessment-framework-economic-success-cities/assessment-framework-economic-success-cities.pdf
+  keyword: "impact evaluation, cost-benefit analysis, transport, urban planning, resilience, cities"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/assessment-framework-economic-success-cities/">
+---
+
+[Collier, P., Glaeser, E., [Venables, A.J.](https://tonyvenables.weebly.com/), [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Harman, O., and Blake, M.]{.authors}
+
+*Global Future Cities Policy Framing Paper*. UN-Habitat, November 2018.
+
+[**[Download the PDF](assessment-framework-economic-success-cities.pdf)** (1.0 MB) &nbsp;·&nbsp; [Global Future Cities Programme page](https://www.globalfuturecities.org/node/171) &nbsp;·&nbsp; [Companion paper: embedding resilience](../embedding-resilience-city-responses-shocks-stresses/index.qmd)]{.fields}
+
+## Summary
+
+The Foreign and Commonwealth Office (FCO) Future Cities Programme is built around
+three key pillars: transport, urban planning and resilience. With the programme
+contributing a significant investment and lasting almost three years, ensuring
+the measurement of outcomes and future learning from these pillars is an
+important step to maximise the benefits and achieve ongoing prosperity in the
+future. Building an assessment framework for measuring economic success prior to
+the interventions taking place is an essential first step in understanding which
+potential benefits the cities receive from the interventions under this
+programme. The framework will also help to leverage cross-country learning such
+that similar benefits may be felt by an expanded network of low- and
+middle-income cities transitioning with similar challenges and problems to those
+faced by the nineteen FCO Future Cities.
+
+Urban systems are relatively unique in the way in which impact measurement should
+be framed. Any changes to one part of the system reverberates and spills over to
+other parts of the system, making it difficult to isolate the true effect of the
+intervention. Whilst using simple experimental techniques are the 'Gold Standard'
+in common scientific and economic problems, they are often not capable of
+accounting for a city's complexity. This economic assessment framework attempts
+to provide some insight into rigorous techniques that effectively deal with this
+complexity and will ensure a useful review process of the FCO interventions.
+
+## About the programme
+
+The FCO Global Future Cities Programme aims to promote sustainable, inclusive, and
+economic growth in 19 cities across 10 countries worldwide including Turkey, Brazil,
+South Africa, Nigeria, Indonesia, Malaysia, Philippines, Vietnam, Myanmar and
+Thailand.
+
+In response to a unique opportunity for a wider set of policy makers to learn
+from the Global Future Cities Programme, this Assessment framework for measuring
+economic success has been drafted. This paper seeks to highlight key impact
+evaluation best practices and key gaps of cities research, so that the programme
+can make strategic research investments. The results will allow low and middle
+income cities to learn and prosper from today's actions in years to come.
+
+The International Growth Centre prepared the paper for the programme, which was
+funded by UK aid and supported by UN-Habitat.
+
+## How to cite
+
+Collier, P., Glaeser, E., Venables, A.J., Delbridge, V., Harman, O., and Blake, M. (2018). *Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions*. Global Future Cities Policy Framing Paper.
+<https://www.globalfuturecities.org/node/171>

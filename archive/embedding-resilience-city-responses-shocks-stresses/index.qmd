@@ -1,0 +1,88 @@
+---
+title: "Embedding Resilience: City Responses to Acute Shocks and Chronic Stresses"
+description: "How middle-income cities can build resilience to acute shocks and chronic stresses, from disaster preparedness and regulation to long-run planning and finance."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Paul Collier
+    - Edward Glaeser
+    - Anthony J. Venables
+    - Oliver Harman
+  issued: 2018-11-01
+  publisher: UN-Habitat
+  collection-title: "Global Future Cities Policy Framing Paper"
+  language: en
+  url: https://www.oliverharman.me/archive/embedding-resilience-city-responses-shocks-stresses/
+  pdf-url: https://www.oliverharman.me/archive/embedding-resilience-city-responses-shocks-stresses/embedding-resilience-city-responses-shocks-stresses.pdf
+  keyword: "urban resilience, climate adaptation, flooding, disaster preparedness, cities"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/embedding-resilience-city-responses-shocks-stresses/">
+---
+
+[Collier, P., Glaeser, E., [Venables, A.J.](https://tonyvenables.weebly.com/), and Harman, O.]{.authors}
+
+*Global Future Cities Policy Framing Paper*. UN-Habitat, November 2018.
+
+[**[Download the PDF](embedding-resilience-city-responses-shocks-stresses.pdf)** (2.7 MB) &nbsp;·&nbsp; [Global Future Cities Programme page](https://www.globalfuturecities.org/node/168) &nbsp;·&nbsp; [Companion paper: assessment framework for measuring economic success](../assessment-framework-economic-success-cities/index.qmd)]{.fields}
+
+## Summary
+
+Resilience to shocks comes from reducing exposure to them, and building cushions
+that manage them better. Acute shocks include seismic events, periodic heatwaves,
+droughts and flooding. Chronic stresses – in particular those associated with
+climate change – build up in the longer term, increasing the frequency of acute
+shocks and creating their own chronic problems, such as sea-level rise. Estimates
+show that, if nothing is changed, the global economic costs to cities due to
+flooding and sea level rise alone will, by 2050, be about 1 trillion USD pa.
+
+The impacts of acute shocks and chronic stress will unfold on different time
+scales, and policymakers need to act now with a view to establishing resilience
+in the short, the medium and the long term.
+
+In the short term, there are acute challenges which require actions that deliver
+results fast. These include adaption measures to build government and community
+awareness and capacity for disaster response. A wider set of adaptation measures
+will yield results in the medium term. These include 'hard' measures, such as the
+construction of better infrastructure. As importantly, 'soft' measures such as
+building and land-use regulations, and regulatory schemes for traffic control and
+for water use need to be designed and put in place. Planning for long term change
+requires developing city foresight and flexibility. Data and knowledge management
+systems are needed, cities need to learn from others and, crucially, institutions
+need to develop in a manner that enables them to adjust and manage a radically
+different environment.
+
+In parallel with adaptation, policies must seek to mitigate risks. Depending on
+context, mitigation policies may have longer run impacts, this reinforcing the
+case for early action. However, in many cases there are 'win-win' actions,
+delivering both short and long run benefits. For example, restricting the burning
+of fossil fuels has immediate health gains as well as long run climate benefit;
+greening of the urban environment mitigates the heat island effect, as well as
+acting as a carbon sink and reducing the need for air-conditioning.
+
+## About the programme
+
+The FCO Global Future Cities Programme aims to promote sustainable, inclusive, and
+economic growth in 19 cities across 10 countries worldwide including Turkey, Brazil,
+South Africa, Nigeria, Indonesia, Malaysia, Philippines, Vietnam, Myanmar and
+Thailand.
+
+In response to the significant challenges faced by middle income cities in
+improving resilience and protecting vulnerable populations from shocks and
+stresses, resilience is one of the key pillars of the FCO Prosperity Fund's
+Global Future Cities Programme. This paper seeks to frame and inform key areas of
+urban resilience policy, based on economic research, cross country evidence, and
+on initial learnings from the Strategic Development Phase of the Programme. In
+this way, it seeks to provide an evidence base for future decision making in
+urban resilience.
+
+The International Growth Centre prepared the paper for the programme, which was
+funded by UK aid and supported by UN-Habitat.
+
+## How to cite
+
+Collier, P., Glaeser, E., Venables, A.J., and Harman, O. (2018). *Embedding Resilience: City Responses to Acute Shocks and Chronic Stresses*. Global Future Cities Policy Framing Paper.
+<https://www.globalfuturecities.org/node/168>
