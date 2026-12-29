@@ -1,14 +1,16 @@
 ---
 title: "Paper archive"
-description: "Free copies of Oliver Harman's publicly funded reports and papers, starting with four city case studies on municipal finance for UN-Habitat and the International Growth Centre."
+description: "Free copies of Oliver Harman's publicly funded reports and policy papers on cities and development, each with its summary, full text and citation."
 ---
 
 Each paper has its own page with a summary, the full text as a PDF and the
 details needed to cite it, and a link to the version held by its original
-publisher. More of my policy research will be added here, and the
-rest is listed on the [policy research page](../policy.qmd).
+publisher. More of my policy research will be added here, and the rest is
+listed on the [policy research page](../policy.qmd).
 
-## Financing Sustainable Urban Development case studies (2022)
+## Financing cities
+
+### Financing Sustainable Urban Development case studies (2022)
 
 These are four of the five city case studies prepared for an initiative requested by the
 European Parliament and implemented by the European Commission and UN-Habitat,
@@ -39,4 +41,64 @@ European Union.
   [Case Study 5. UN-Habitat and International Growth Centre, March 2022]{.venue}
   [How Mzuzu, Malawi's third largest city, raised realised revenues seven-fold between 2013 and 2018 with a simple property valuation system, and the legal barriers that held back further progress.]{.desc}
   [[Summary and citation](enhancing-financial-position-cities-mzuzu/index.qmd) [PDF](enhancing-financial-position-cities-mzuzu/enhancing-financial-position-cities-mzuzu.pdf)]{.links}
+:::
+
+### Tax policy briefs
+
+::: {.pubs}
+- **COVID-19 and Taxes: Policies for the Post-Pandemic Recovery**
+  [Harman, O., Jensen, A., Naeem, F., Saab, M., Wani, S., and Wilkinson, N.]{.authors}
+  [IGC Policy Brief. International Growth Centre, January 2021]{.venue}
+  [Reform options for raising revenue in developing countries after COVID-19, across wealth, property, consumption and corporate income taxes.]{.desc}
+  [[Summary and citation](covid-19-and-taxes-post-pandemic-recovery/index.qmd) [PDF](covid-19-and-taxes-post-pandemic-recovery/covid-19-and-taxes-post-pandemic-recovery.pdf)]{.links}
+
+- **Urban Property Taxes in Pakistan's Punjab**
+  [Wani, S., Shaikh, H., and Harman, O.]{.authors}
+  [IGC Policy Brief. International Growth Centre, November 2020]{.venue}
+  [The state of urban property taxation in Pakistan's Punjab, why it matters for public finance, and the trade-offs between valuation systems.]{.desc}
+  [[Summary and citation](urban-property-taxes-pakistan-punjab/index.qmd) [PDF](urban-property-taxes-pakistan-punjab/urban-property-taxes-pakistan-punjab.pdf)]{.links}
+:::
+
+## Sustainability and climate
+
+::: {.pubs}
+- **Creating Cleaner Cities: Policy Options for Solid Waste Management**
+  [Delbridge, V., Glaeser, E.L., Harman, O., Joshi, M., and Spence, E.]{.authors}
+  [IGC Synthesis Paper. International Growth Centre, September 2025]{.venue}
+  [Policy options for solid waste management in low- and middle-income cities, from collection and disposal to who provides services, compliance and funding.]{.desc}
+  [[Summary and citation](creating-cleaner-cities-solid-waste-management/index.qmd) [PDF](creating-cleaner-cities-solid-waste-management/creating-cleaner-cities-solid-waste-management.pdf)]{.links}
+
+- **Policy Options for Solid Waste Management**
+  [Delbridge, V., Glaeser, E.L., Harman, O., Joshi, M., and Spence, E.]{.authors}
+  [IGC Policy Toolkit. International Growth Centre, October 2025]{.venue}
+  [A policy toolkit on solid waste management for city leaders, drawing on reforming cities across Africa, Asia and the Middle East.]{.desc}
+  [[Summary and citation](policy-options-solid-waste-management-toolkit/index.qmd) [PDF](policy-options-solid-waste-management-toolkit/policy-options-solid-waste-management-toolkit.pdf)]{.links}
+
+- **Sustainable Urbanisation in Developing Countries: Cities as Places to Innovate, Trade, and Work**
+  [Delbridge, V., Harman, O., Oliveira-Cunha, J., and Venables, A.J.]{.authors}
+  [IGC Growth Brief. International Growth Centre, November 2022]{.venue}
+  [How cities in sub-Saharan Africa and South Asia can plan for the growth in urban industries and services that the transition to net zero will bring.]{.desc}
+  [[Summary and citation](sustainable-urbanisation-cities-places-to-innovate-trade-work/index.qmd) [PDF](sustainable-urbanisation-cities-places-to-innovate-trade-work/sustainable-urbanisation-cities-places-to-innovate-trade-work.pdf)]{.links}
+
+- **Sustainable Urbanisation in Developing Countries: Cities as Places to Live**
+  [Delbridge, V., Harman, O., Oliveira-Cunha, J., and Venables, A.J.]{.authors}
+  [IGC Growth Brief. International Growth Centre, October 2022]{.venue}
+  [How density, access to public services and today's infrastructure choices shape the climate resilience and liveability of cities in developing countries.]{.desc}
+  [[Summary and citation](sustainable-urbanisation-cities-places-to-live/index.qmd) [PDF](sustainable-urbanisation-cities-places-to-live/sustainable-urbanisation-cities-places-to-live.pdf)]{.links}
+:::
+
+## Cities, transport and migration
+
+::: {.pubs}
+- **Urbanisation, Rural Development, and Migration**
+  [Ratra, V., Harman, O., Bhimsaria, S., and Dobermann, T.]{.authors}
+  [IGC India Evidence Paper. International Growth Centre, July 2025]{.venue}
+  [How urbanisation, rural transformation and migration interact in India, and the case for integrated, evidence-based policy and research.]{.desc}
+  [[Summary and citation](india-urbanisation-rural-development-migration/index.qmd) [PDF](india-urbanisation-rural-development-migration/india-urbanisation-rural-development-migration.pdf)]{.links}
+
+- **The BRT and the Danfo: A Case Study of Lagos' Transport Reforms from 1999-2019**
+  [Otunola, B., Harman, O., and Kriticos, S.]{.authors}
+  [IGC Cities that Work Case Study. International Growth Centre, October 2019]{.venue}
+  [How Lagos opened Africa's first bus rapid transit system in 2008, and what its transport reforms from 1999 to 2019 offer other cities.]{.desc}
+  [[Summary and citation](brt-and-danfo-lagos-transport-reforms/index.qmd) [PDF](brt-and-danfo-lagos-transport-reforms/brt-and-danfo-lagos-transport-reforms.pdf)]{.links}
 :::

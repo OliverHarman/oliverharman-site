@@ -1,0 +1,62 @@
+---
+title: "COVID-19 and Taxes: Policies for the Post-Pandemic Recovery"
+description: "Reform options for raising revenue in developing countries after COVID-19, across wealth, property, consumption and corporate income taxes."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Oliver Harman
+    - Anders Jensen
+    - Farria Naeem
+    - Moussa Saab
+    - Shahrukh Wani
+    - Nick Wilkinson
+  issued: 2021-01-27
+  publisher: International Growth Centre
+  collection-title: IGC Policy Brief
+  doi: 10.35489/bsg-igc-pb_2021/1
+  language: en
+  url: https://www.oliverharman.me/archive/covid-19-and-taxes-post-pandemic-recovery/
+  pdf-url: https://www.oliverharman.me/archive/covid-19-and-taxes-post-pandemic-recovery/covid-19-and-taxes-post-pandemic-recovery.pdf
+  keyword: "taxation, COVID-19, wealth tax, property tax, revenue mobilisation, developing countries"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/covid-19-and-taxes-post-pandemic-recovery/">
+---
+
+[Harman, O., Jensen, A., Naeem, F., Saab, M., Wani, S., and Wilkinson, N.]{.authors}
+
+*IGC Policy Brief*. International Growth Centre, January 2021.
+[doi:10.35489/bsg-igc-pb_2021/1](https://doi.org/10.35489/bsg-igc-pb_2021/1)
+
+[**[Download the PDF](covid-19-and-taxes-post-pandemic-recovery.pdf)** (1.6 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/covid-19-and-taxes-policies-post-pandemic-recovery)]{.fields}
+
+## Summary
+
+The COVID-19 pandemic has placed unprecedented strain on public finances
+across developing countries. Large fiscal responses and weak economic activity
+have widened deficits and increased public debt, which for many will be
+unsustainable over the medium-term.
+
+It is important for policymakers to consider policies for mobilising
+additional revenue. To this end, this policy brief discusses reform options
+across four types of taxes: wealth, property, consumption, and corporate
+income.
+
+Wealth taxes are underutilised as a policy tool. There is an opportunity to
+leverage them in response to COVID-19 as they can help reduce inequality and
+pave the way for equitable recovery. Linked to this option is the expansion of
+taxes on land and property, targeting the most visible form of wealth in most
+countries.
+
+The brief also outlines policy recommendations on more conventional tools:
+consumption and corporate taxes, which can be used more effectively to raise
+revenue by, for example, rationalising tax expenditures and using technology.
+
+
+## How to cite
+
+Harman, O., Jensen, A., Naeem, F., Saab, M., Wani, S., and Wilkinson, N. (2021). *COVID-19 and Taxes: Policies for the Post-Pandemic Recovery*. IGC Policy Brief. International Growth Centre.
+<https://doi.org/10.35489/bsg-igc-pb_2021/1>

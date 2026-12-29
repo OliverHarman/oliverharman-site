@@ -1,0 +1,51 @@
+---
+title: "The BRT and the Danfo: A Case Study of Lagos' Transport Reforms from 1999-2019"
+description: "How Lagos opened Africa's first bus rapid transit system in 2008, and what its transport reforms from 1999 to 2019 offer other cities."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  title: "The BRT and the Danfo: A Case Study of Lagos’ Transport Reforms from 1999-2019"
+  author:
+    - Biodun Otunola
+    - Oliver Harman
+    - Sebastian Kriticos
+  issued: 2019-10-28
+  publisher: International Growth Centre
+  collection-title: IGC Cities that Work Case Study
+  language: en
+  url: https://www.oliverharman.me/archive/brt-and-danfo-lagos-transport-reforms/
+  pdf-url: https://www.oliverharman.me/archive/brt-and-danfo-lagos-transport-reforms/brt-and-danfo-lagos-transport-reforms.pdf
+  keyword: "bus rapid transit, public transport, transport reform, Lagos, Nigeria"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/brt-and-danfo-lagos-transport-reforms/">
+---
+
+[Otunola, B., Harman, O., and Kriticos, S.]{.authors}
+
+*IGC Cities that Work Case Study*. International Growth Centre, October 2019.
+
+[**[Download the PDF](brt-and-danfo-lagos-transport-reforms.pdf)** (4.6 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/brt-and-danfo-case-study-lagos-transport-reforms-1999-2019)]{.fields}
+
+## Summary
+
+Over the last 20 years, Lagos has had to make large-scale investments in
+transport infrastructure to keep up with its growing population. Most notably,
+in 2008, Lagos opened the first ever Bus Rapid Transit (BRT) system on the
+African continent. Today, the system boasts two different lines which cover
+over 35.5 km of track and transport over 350,000 commuters on a daily basis.
+Through the BRT and wider reforms, Lagos has been able to achieve reductions in
+travel times of up to one-third since 2008, relieving an estimated USD\$240M in
+economic loss each year.
+
+This case study provides a detailed account of the Lagos experience,
+highlighting key factors behind its successful reforms as well as important
+lessons for other cities looking to improve their public transport systems.
+
+
+## How to cite
+
+Otunola, B., Harman, O., and Kriticos, S. (2019). *The BRT and the Danfo: A Case Study of Lagos' Transport Reforms from 1999-2019*. IGC Cities that Work Case Study. International Growth Centre.
+<https://www.theigc.org/publications/brt-and-danfo-case-study-lagos-transport-reforms-1999-2019>

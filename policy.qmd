@@ -73,14 +73,14 @@ in French, Somali, Arabic or Hindi; ask if you need one.
   [[Report](https://unhabitat.org/financing-sustainable-urban-development)]{.links}
 
 - **COVID-19 and Taxes: Policies for the Post-Pandemic Recovery** (2021)
-  [With Jensen, A., Naeem, F., Rukh, S., Saab, M., and Wilkinson, N.]{.authors}
+  [With Jensen, A., Naeem, F., Saab, M., Wani, S., and Wilkinson, N.]{.authors}
   [IGC Policy Brief. Arabic translation available. [doi:10.35489/bsg-igc-pb_2021/1](https://doi.org/10.35489/bsg-igc-pb_2021/1)]{.venue}
-  [[Brief](https://www.theigc.org/publication/covid-19-and-taxes-policies-for-the-post-pandemic-recovery/)]{.links}
+  [[Brief](https://www.theigc.org/publication/covid-19-and-taxes-policies-for-the-post-pandemic-recovery/) [Archive copy](archive/covid-19-and-taxes-post-pandemic-recovery/index.qmd)]{.links}
 
 - **Urban Property Taxes in Pakistan's Punjab** (2020)
   [With Shaikh, H., and Wani, S.]{.authors}
   [IGC Policy Brief. [doi:10.35489/bsg-igc-pb_2020/1](https://doi.org/10.35489/bsg-igc-pb_2020/1)]{.venue}
-  [[Brief](https://www.theigc.org/publication/urban-property-taxes-in-pakistans-punjab/)]{.links}
+  [[Brief](https://www.theigc.org/publication/urban-property-taxes-in-pakistans-punjab/) [Archive copy](archive/urban-property-taxes-pakistan-punjab/index.qmd)]{.links}
 
 - **Key Considerations for Government Housing Provision in Somaliland** (2020)
   [IGC Policy Note to the Ministry of Public Works, Land and Housing, Government of Somaliland]{.venue}
@@ -126,19 +126,19 @@ The book and book chapters on this theme are listed under [research](research.qm
 - **Creating Cleaner Cities: Policy Options for Solid Waste Management** (2025)
   [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Glaeser, E., Joshi, M., and Spence, E.]{.authors}
   [IGC Synthesis Paper and Policy Toolkit]{.venue}
-  [[Paper](https://www.theigc.org/publications/creating-cleaner-cities-policy-options-solid-waste-management) [Toolkit](https://www.theigc.org/publications/policy-options-solid-waste-management)]{.links}
+  [[Paper](https://www.theigc.org/publications/creating-cleaner-cities-policy-options-solid-waste-management) [Toolkit](https://www.theigc.org/publications/policy-options-solid-waste-management) [Paper (archive copy)](archive/creating-cleaner-cities-solid-waste-management/index.qmd) [Toolkit (archive copy)](archive/policy-options-solid-waste-management-toolkit/index.qmd)]{.links}
   [**Media and commentary:** [Creating cleaner cities (IGC blog)](https://www.theigc.org/blogs/cleaner-cities-urban-waste-management) [Politics of trash (IGC blog)](https://www.theigc.org/blogs/politics-trash-waste-management-trust-cities) [What's in the bin? (IGC blog)](https://www.theigc.org/blogs/whats-in-the-bin-cities-waste-data) [From 4 to 54 (Ideas for India)](https://www.ideasforindia.in/topics/environment/from-4-to-54-hits-and-misses-in-india-s-waste-reforms)]{.media}
 
 - **Sustainable Urbanisation in Developing Countries: Cities as Places to Live** (2022)
   [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Oliveira-Cunha, J., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
   [IGC Growth Brief. [doi:10.35489/bsg-igc-wp_2022/026](https://doi.org/10.35489/bsg-igc-wp_2022/026)]{.venue}
-  [[Brief](https://www.theigc.org/reader/sustainable-urbanisation-in-developing-countries-cities-as-places-to-live/)]{.links}
+  [[Brief](https://www.theigc.org/reader/sustainable-urbanisation-in-developing-countries-cities-as-places-to-live/) [Archive copy](archive/sustainable-urbanisation-cities-places-to-live/index.qmd)]{.links}
   [**Media and commentary:** [How developing countries can embrace change and reap opportunities from sustainable urbanisation (World Economic Forum)](https://www.weforum.org/agenda/2023/09/sustainable-urbanisation-in-developing-countries-adjusting-to-changing-opportunities/)]{.media}
 
-- **Sustainable Urbanisation in Developing Countries: Cities as Places to Innovate, Work and Trade** (2022)
+- **Sustainable Urbanisation in Developing Countries: Cities as Places to Innovate, Trade and Work** (2022)
   [With [Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Oliveira-Cunha, J., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
   [IGC Growth Brief. [doi:10.35489/bsg-igc-wp_2022/027](https://doi.org/10.35489/bsg-igc-wp_2022/027)]{.venue}
-  [[Brief](https://www.theigc.org/reader/sustainable-urbanisation-in-developing-countries-cities-as-places-to-innovate-trade-and-work/)]{.links}
+  [[Brief](https://www.theigc.org/reader/sustainable-urbanisation-in-developing-countries-cities-as-places-to-innovate-trade-and-work/) [Archive copy](archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/index.qmd)]{.links}
 
 - **Written Evidence on Climate Change, Development and COP26** (2021)
   [With the International Growth Centre]{.authors}
@@ -164,12 +164,12 @@ The book and book chapters on this theme are listed under [research](research.qm
 - **IGC India Evidence Paper: Urbanisation, Rural Development and Migration** (2025)
   [With Ratra, V., Bhimsaria, S., and Dobermann, T.]{.authors}
   [IGC Evidence Paper, India Sustainable Growth Hub]{.venue}
-  [[Paper](https://www.theigc.org/publications/igc-india-evidence-paper-urbanisation-rural-development-and-migration)]{.links}
+  [[Paper](https://www.theigc.org/publications/igc-india-evidence-paper-urbanisation-rural-development-and-migration) [Archive copy](archive/india-urbanisation-rural-development-migration/index.qmd)]{.links}
 
-- **The BRT and the Danfo: A Study of Lagos' Transport Reforms from 1999 to 2019** (2019)
+- **The BRT and the Danfo: A Case Study of Lagos' Transport Reforms from 1999 to 2019** (2019)
   [With Otunola, B., and Kriticos, S.]{.authors}
   [IGC Cities that Work Case Study]{.venue}
-  [[Case study](https://www.theigc.org/publication/the-brt-and-the-danfo-a-case-study-of-lagos-transport-reforms-from-1999-2019/)]{.links}
+  [[Case study](https://www.theigc.org/publication/the-brt-and-the-danfo-a-case-study-of-lagos-transport-reforms-from-1999-2019/) [Archive copy](archive/brt-and-danfo-lagos-transport-reforms/index.qmd)]{.links}
   [**Media and commentary:** [Learning from Lagos (Think Global Health)](https://www.thinkglobalhealth.org/article/learning-lagos)]{.media}
 
 - **Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions** (2018)

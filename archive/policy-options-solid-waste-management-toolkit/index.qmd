@@ -1,0 +1,74 @@
+---
+title: "Policy Options for Solid Waste Management"
+description: "A policy toolkit on solid waste management for city leaders, drawing on reforming cities across Africa, Asia and the Middle East."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Victoria Delbridge
+    - Edward L. Glaeser
+    - Oliver Harman
+    - Mrunmai Joshi
+    - Erin Spence
+  issued: 2025-10-01
+  publisher: International Growth Centre
+  collection-title: IGC Policy Toolkit
+  language: en
+  url: https://www.oliverharman.me/archive/policy-options-solid-waste-management-toolkit/
+  pdf-url: https://www.oliverharman.me/archive/policy-options-solid-waste-management-toolkit/policy-options-solid-waste-management-toolkit.pdf
+  keyword: "solid waste management, municipal services, informal sector, policy toolkit, cities"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/policy-options-solid-waste-management-toolkit/">
+---
+
+[[Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Glaeser, E.L., Harman, O., Joshi, M., and Spence, E.]{.authors}
+
+*IGC Policy Toolkit*. International Growth Centre, October 2025.
+
+[**[Download the PDF](policy-options-solid-waste-management-toolkit.pdf)** (4.2 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/policy-options-solid-waste-management) &nbsp;·&nbsp; [Full synthesis paper](../creating-cleaner-cities-solid-waste-management/index.qmd)]{.fields}
+
+## Summary
+
+This toolkit summarises practical lessons on solid waste management, from
+reforming cities across Africa, Asia and the Middle East. It highlights the
+trade-offs that municipal leaders face between ambition and feasibility, cost
+recovery and affordability, enforcement and trust.
+
+Urban waste management is both a practical necessity and a visible reflection
+of city governance. In low- and middle-income cities, uncollected refuse
+undermines health, productivity, and public confidence. It clogs drainage,
+fuels flooding, and contributes to respiratory disease through open burning.
+
+Solid waste management in developing cities already consumes one-fifth of
+municipal budgets on average, yet service delivery remains uneven and
+financially precarious.
+
+This toolkit synthesises global evidence and experience to guide policymakers
+in designing credible, affordable, and politically viable reforms. Its key
+messages are:
+
+1. Focus on reliable basic collection, with technologies appropriate to local
+   conditions. Without convenient and predictable collection, no waste system
+   can succeed.
+2. Integrating informal collectors strengthens both coverage and efficiency.
+   The informal sector is a critical municipal partner that can be supported
+   rather than displaced.
+3. Sustainable funding must balance cost recovery with affordability, while
+   also incentivising proper waste management behaviour. Effective financial
+   design underpins durable reform and sustains compliance.
+4. Compliance is sustained by trust and transparency, not penalties alone.
+   Long-term behavioural change requires predictability, communication, and
+   civic legitimacy.
+
+## Related writing
+
+[Creating cleaner cities (IGC blog)](https://www.theigc.org/blogs/cleaner-cities-urban-waste-management) &nbsp;·&nbsp; [Politics of trash (IGC blog)](https://www.theigc.org/blogs/politics-trash-waste-management-trust-cities) &nbsp;·&nbsp; [What's in the bin? (IGC blog)](https://www.theigc.org/blogs/whats-in-the-bin-cities-waste-data) &nbsp;·&nbsp; [From 4 to 54 (Ideas for India)](https://www.ideasforindia.in/topics/environment/from-4-to-54-hits-and-misses-in-india-s-waste-reforms)
+
+
+## How to cite
+
+Delbridge, V., Glaeser, E.L., Harman, O., Joshi, M., and Spence, E. (2025). *Policy Options for Solid Waste Management*. IGC Policy Toolkit. International Growth Centre.
+<https://www.theigc.org/publications/policy-options-solid-waste-management>

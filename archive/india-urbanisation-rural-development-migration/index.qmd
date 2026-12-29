@@ -1,0 +1,60 @@
+---
+title: "Urbanisation, Rural Development, and Migration"
+description: "How urbanisation, rural transformation and migration interact in India, and the case for integrated, evidence-based policy and research."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Vastav Ratra
+    - Oliver Harman
+    - Shruti Bhimsaria
+    - Tim Dobermann
+  issued: 2025-07-01
+  publisher: International Growth Centre
+  collection-title: IGC India Evidence Paper
+  language: en
+  url: https://www.oliverharman.me/archive/india-urbanisation-rural-development-migration/
+  pdf-url: https://www.oliverharman.me/archive/india-urbanisation-rural-development-migration/india-urbanisation-rural-development-migration.pdf
+  keyword: "urbanisation, rural development, migration, local governance, India"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/india-urbanisation-rural-development-migration/">
+---
+
+[Ratra, V., Harman, O., Bhimsaria, S., and Dobermann, T.]{.authors}
+
+*IGC India Evidence Paper*. International Growth Centre, July 2025.
+
+[**[Download the PDF](india-urbanisation-rural-development-migration.pdf)** (1.1 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/igc-india-evidence-paper-urbanisation-rural-development-and-migration)]{.fields}
+
+## Summary
+
+India's development hinges on the interaction between urbanisation, rural
+transformation, and migration, which together shape economic growth,
+inclusion, and climate resilience.
+
+- Urban areas are growing rapidly but face infrastructure, governance, and
+  environmental challenges, while rural regions struggle with stagnant incomes
+  and limited opportunities.
+- Migration serves as both a coping mechanism and a pathway to opportunity, but
+  migrants face systemic barriers in cities, especially in accessing services
+  and protections.
+- Local governance institutions are under-equipped to manage complex
+  transitions, with gaps in planning, service delivery, and fiscal autonomy.
+- Urban poverty needs to be better understood, especially as migration places
+  increasing pressure on city systems. To ensure cities can accommodate
+  expanding populations while promoting equity, they must be better equipped
+  to deliver affordable housing, inclusive public services, and dignified
+  livelihoods.
+
+This paper calls for integrated, evidence-based policies and research to
+address cross-cutting issues and support inclusive, climate-resilient
+development across urban and rural India.
+
+
+## How to cite
+
+Ratra, V., Harman, O., Bhimsaria, S., and Dobermann, T. (2025). *Urbanisation, Rural Development, and Migration*. IGC India Evidence Paper. International Growth Centre.
+<https://www.theigc.org/publications/igc-india-evidence-paper-urbanisation-rural-development-and-migration>

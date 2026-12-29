@@ -13,5 +13,8 @@ out_dir = pathlib.Path(os.environ.get("QUARTO_PROJECT_OUTPUT_DIR", "_site"))
 for page in (out_dir / "archive").glob("*/index.html"):
     html = page.read_bytes()
     fixed = html.replace(b'name="citation_fulltext_html_url"', b'name="citation_abstract_html_url"')
+    # Quarto escapes a straight apostrophe in citation tags twice ("&amp;amp;#039;"),
+    # which Scholar would read literally; use a typographic apostrophe instead.
+    fixed = fixed.replace(b"&amp;amp;#039;", "\u2019".encode("utf-8"))
     if fixed != html:
         page.write_bytes(fixed)

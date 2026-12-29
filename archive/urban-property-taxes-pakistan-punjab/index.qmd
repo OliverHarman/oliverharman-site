@@ -1,0 +1,54 @@
+---
+title: "Urban Property Taxes in Pakistan's Punjab"
+description: "The state of urban property taxation in Pakistan's Punjab, why it matters for public finance, and the trade-offs between valuation systems."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  title: "Urban Property Taxes in Pakistan’s Punjab"
+  author:
+    - Shahrukh Wani
+    - Hina Shaikh
+    - Oliver Harman
+  issued: 2020-11-02
+  publisher: International Growth Centre
+  collection-title: IGC Policy Brief
+  doi: 10.35489/bsg-igc-pb_2020/1
+  language: en
+  url: https://www.oliverharman.me/archive/urban-property-taxes-pakistan-punjab/
+  pdf-url: https://www.oliverharman.me/archive/urban-property-taxes-pakistan-punjab/urban-property-taxes-pakistan-punjab.pdf
+  keyword: "property tax, valuation, municipal finance, Punjab, Pakistan"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/urban-property-taxes-pakistan-punjab/">
+---
+
+[Wani, S., Shaikh, H., and Harman, O.]{.authors}
+
+*IGC Policy Brief*. International Growth Centre, November 2020.
+[doi:10.35489/bsg-igc-pb_2020/1](https://doi.org/10.35489/bsg-igc-pb_2020/1)
+
+[**[Download the PDF](urban-property-taxes-pakistan-punjab.pdf)** (0.7 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/urban-property-taxes-pakistans-punjab)]{.fields}
+
+## Summary
+
+Property tax is a significantly under-utilised tax instrument in Punjab,
+accounting for only 6% of the total provincial tax. With a population of over
+100 million, all of Punjab collects less urban property tax than the city of
+Chennai in India, home to about 10 million people.
+
+Punjab's cities have significant service delivery deficits. For example, only
+35% of urban households in Punjab have piped water. These deficits will worsen
+in the absence of local financing that can be used to make public investments.
+
+This policy brief outlines the current landscape of property taxation in
+Punjab, highlights the significance of this source of public finance, and
+frames future policy direction, particularly the trade-offs between various
+valuation systems.
+
+
+## How to cite
+
+Wani, S., Shaikh, H., and Harman, O. (2020). *Urban Property Taxes in Pakistan's Punjab*. IGC Policy Brief. International Growth Centre.
+<https://doi.org/10.35489/bsg-igc-pb_2020/1>

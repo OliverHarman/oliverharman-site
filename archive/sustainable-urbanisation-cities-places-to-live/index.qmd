@@ -1,0 +1,56 @@
+---
+title: "Sustainable Urbanisation in Developing Countries: Cities as Places to Live"
+description: "How density, access to public services and today's infrastructure choices shape the climate resilience and liveability of cities in developing countries."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Victoria Delbridge
+    - Oliver Harman
+    - Juliana Oliveira-Cunha
+    - Anthony J. Venables
+  issued: 2022-10-21
+  publisher: International Growth Centre
+  collection-title: IGC Growth Brief
+  doi: 10.35489/bsg-igc-wp_2022/026
+  language: en
+  url: https://www.oliverharman.me/archive/sustainable-urbanisation-cities-places-to-live/
+  pdf-url: https://www.oliverharman.me/archive/sustainable-urbanisation-cities-places-to-live/sustainable-urbanisation-cities-places-to-live.pdf
+  keyword: "sustainable urbanisation, climate change, adaptation, urban density, developing countries"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/sustainable-urbanisation-cities-places-to-live/">
+---
+
+[[Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Harman, O., Oliveira-Cunha, J., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
+
+*IGC Growth Brief*. International Growth Centre, October 2022.
+[doi:10.35489/bsg-igc-wp_2022/026](https://doi.org/10.35489/bsg-igc-wp_2022/026)
+
+[**[Download the PDF](sustainable-urbanisation-cities-places-to-live.pdf)** (1.6 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/sustainable-urbanisation-developing-countries-cities-places-live) &nbsp;·&nbsp; [Companion brief: cities as places to innovate, trade, and work](../sustainable-urbanisation-cities-places-to-innovate-trade-work/index.qmd)]{.fields}
+
+## Summary
+
+Climate change has presented cities with new challenges and opportunities for
+improving their liveability. If well-managed, cities offer both adaptation and
+mitigation benefits, as well as sustainable development opportunities, that
+other forms of living cannot.
+
+Key messages:
+
+1. Cities in developing countries are both the most vulnerable to climate
+   change and the most viable solution to managing its impacts.
+2. Urban density enables reduction in per capita emissions from infrastructure
+   and services.
+3. Access to local public goods and services aids resilience to environmental
+   shocks and stressors.
+4. Decisions about the city's physical characteristics and infrastructure today
+   will lock-in long-term consequences for the future.
+
+
+## How to cite
+
+Delbridge, V., Harman, O., Oliveira-Cunha, J., and Venables, A.J. (2022). *Sustainable Urbanisation in Developing Countries: Cities as Places to Live*. IGC Growth Brief. International Growth Centre.
+<https://doi.org/10.35489/bsg-igc-wp_2022/026>

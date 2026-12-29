@@ -1,0 +1,57 @@
+---
+title: "Sustainable Urbanisation in Developing Countries: Cities as Places to Innovate, Trade, and Work"
+description: "How cities in sub-Saharan Africa and South Asia can plan for the growth in urban industries and services that the transition to net zero will bring."
+google-scholar: true
+appendix-cite-as: false
+citation:
+  type: report
+  author:
+    - Victoria Delbridge
+    - Oliver Harman
+    - Juliana Oliveira-Cunha
+    - Anthony J. Venables
+  issued: 2022-11-20
+  publisher: International Growth Centre
+  collection-title: IGC Growth Brief
+  doi: 10.35489/bsg-igc-wp_2022/027
+  language: en
+  url: https://www.oliverharman.me/archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/
+  pdf-url: https://www.oliverharman.me/archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/sustainable-urbanisation-cities-places-to-innovate-trade-work.pdf
+  keyword: "sustainable urbanisation, net zero, green jobs, comparative advantage, developing countries"
+include-in-header:
+  text: |
+    <meta name="citation_fulltext_world_readable" content="">
+    <link rel="canonical" href="https://www.oliverharman.me/archive/sustainable-urbanisation-cities-places-to-innovate-trade-work/">
+---
+
+[[Delbridge, V.](https://www.theigc.org/people/victoria-delbridge), Harman, O., Oliveira-Cunha, J., and [Venables, A.J.](https://tonyvenables.weebly.com/)]{.authors}
+
+*IGC Growth Brief*. International Growth Centre, November 2022.
+[doi:10.35489/bsg-igc-wp_2022/027](https://doi.org/10.35489/bsg-igc-wp_2022/027)
+
+[**[Download the PDF](sustainable-urbanisation-cities-places-to-innovate-trade-work.pdf)** (1.5 MB) &nbsp;·&nbsp; [IGC publication page](https://www.theigc.org/publications/sustainable-urbanisation-developing-countries-cities-places-innovate-trade-and-work) &nbsp;·&nbsp; [Companion brief: cities as places to live](../sustainable-urbanisation-cities-places-to-live/index.qmd)]{.fields}
+
+## Summary
+
+As the transition to a net zero global economy takes hold, there will be new
+opportunities for growth across a wide range of urban industries and services.
+City governments in sub-Saharan Africa and South Asia need to proactively plan
+how they will leverage this to deliver on local productivity and job creation
+objectives.
+
+Key messages:
+
+1. Urbanisation and the creation of modern employment opportunities must be
+   undertaken with greater climate considerations.
+2. Cities can deliver on sustainable growth objectives by leveraging existing
+   comparative advantages and building new ones.
+3. Developing countries have natural endowments that can contribute to the net
+   zero transition, opening up opportunities for urban industries and services.
+4. Building the green cities of tomorrow can provide opportunities to absorb
+   the large pool of low-skilled labour.
+
+
+## How to cite
+
+Delbridge, V., Harman, O., Oliveira-Cunha, J., and Venables, A.J. (2022). *Sustainable Urbanisation in Developing Countries: Cities as Places to Innovate, Trade, and Work*. IGC Growth Brief. International Growth Centre.
+<https://doi.org/10.35489/bsg-igc-wp_2022/027>
