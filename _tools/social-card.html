@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Source of assets/social-card.png, the 1200x630 preview image for pages without a photo.
+     Rebuild after changing the text (from the site folder, in Git Bash):
+     "/c/Program Files/Google/Chrome/Application/chrome.exe" --headless=new --disable-gpu --hide-scrollbars \
+       --force-device-scale-factor=1 --window-size=1200,630 --virtual-time-budget=5000 \
+       --screenshot="$(pwd -W)/assets/social-card.png" "file:///$(pwd -W | sed "s/ /%20/g")/_tools/social-card.html"
+     Then look at the PNG: every line must fit beside the artwork without wrapping. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1200px; height: 630px; background: #ffffff; overflow: hidden;
+         display: flex; align-items: center; font-family: "Source Serif 4", Georgia, serif; }
+  .text { flex: 1; padding: 0 0 0 80px; }
+  h1 { font-size: 76px; font-weight: 600; margin: 0 0 22px; color: #1d1d1b; letter-spacing: -0.5px; }
+  .bar { display: flex; gap: 8px; margin: 0 0 34px; }
+  .bar span { width: 44px; height: 8px; border-radius: 4px; }
+  p { font-family: "IBM Plex Sans", Arial, sans-serif; margin: 0 0 12px; color: #3a3a38; }
+  .role { font-size: 27px; font-weight: 500; color: #1d1d1b; }
+  .inst { font-size: 23px; }
+  .url { font-size: 26px; color: #1b6b5f; margin-top: 40px; font-weight: 500; }
+  .art { width: 470px; height: 630px; display: flex; align-items: center; justify-content: center; padding-right: 50px; }
+  .art img { height: 500px; }
+</style>
+</head>
+<body>
+  <div class="text">
+    <h1>Oliver Harman</h1>
+    <div class="bar"><span style="background:#e4572e"></span><span style="background:#f2a93b"></span><span style="background:#2a9d8f"></span><span style="background:#2f5da8"></span></div>
+    <p class="role">Economic geographer and spatial economist</p>
+    <p class="inst">London School of Economics and Political Science</p>
+    <p class="url">oliverharman.me</p>
+  </div>
+  <div class="art"><img src="../assets/art-home.svg" alt=""></div>
+</body>
+</html>
