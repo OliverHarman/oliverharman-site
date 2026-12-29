@@ -14,6 +14,8 @@ Development Conference.
 Recent editions have run over two days. Mayors and ministers join academic
 economists in the policy sessions and keynote debates, and the research
 sessions and the Young Urban Economist Workshop give space to new papers.
+Earlier editions invited their papers, and since 2024 they have been chosen
+through an international call for papers.
 
 I worked on four editions for the IGC's
 [Cities that Work](https://www.theigc.org/initiatives/cities-work) initiative.
@@ -22,7 +24,8 @@ on the day after the conference. From 2023 to 2025 I was on the organising
 committee with [Victoria Delbridge](https://www.theigc.org/people/victoria-delbridge)
 at the IGC, Harris Selod at the World Bank, and
 [Remi Jedwab](https://www.remijedwab.com/) and Tanner Regan at George
-Washington University. I also co-organised the
+Washington University. For the 2024 and 2025 editions I also sat on the
+academic committee that selected papers from the call. I co-organised the
 [Young Urban Economist Workshop](#young-urban-economist-workshop), which I
 chaired in 2024 and 2025.
 
@@ -31,12 +34,12 @@ chaired in 2024 and 2025.
 ::: {.pubs}
 - **9th: Urban Economics in Action: Addressing African Cities' Challenges**
   [Cape Town Civic Centre, 11–12 June 2025. Hosted by the World Bank, George Washington University, the IGC and the City of Cape Town]{.venue}
-  [It was the first edition with a regional focus on Africa. Geordin Hill-Lewis, Mayor of Cape Town, and Edward Glaeser spoke in the opening session, and Matthew Turner and Kelsey Jack gave the keynote, "Infrastructure, the Backbone of the City". The research sessions covered transport, firms, urban expansion, land and housing, infrastructure and migration. A winter school on urban and regional economics in Africa, which I helped organise, ran on the two days before. I was on the organising committee and chaired the Young Urban Economist Workshop.]{.desc}
+  [It was the first edition with a regional focus on Africa. Geordin Hill-Lewis, Mayor of Cape Town, and Edward Glaeser spoke in the opening session, and Matthew Turner and Kelsey Jack gave the keynote, "Infrastructure, the Backbone of the City". The research sessions covered transport, firms, urban expansion, land and housing, infrastructure and migration. A winter school on urban and regional economics in Africa, which I helped organise, ran on the two days before. I was on the organising and academic committees and chaired the Young Urban Economist Workshop.]{.desc}
   [[IGC event page](https://www.theigc.org/events/9th-urbanization-and-development-conference) [World Bank event page and agenda](https://www.worldbank.org/en/events/2025/06/11/9th-urbanization-and-development-conference) [Videos](https://www.youtube.com/playlist?list=PL2gnsP0zo0wfeQ0QTwwcXB75bXVDpeFZP) [Winter school](https://www.theigc.org/events/winter-school-urban-and-regional-economics-africa)]{.links}
 
 - **8th: Urban Expansion and the Future Spatial Organisation of Cities**
   [World Bank, Washington DC, 7–8 March 2024. Hosted by the World Bank, George Washington University, the IGC and the Millennium Challenge Corporation]{.venue}
-  [Yvonne Aki-Sawyerr, Mayor of Freetown, spoke in the opening session and in a policy session on planning in African cities with Charles Hinga, Kenya's Principal Secretary for Housing and Urban Development. Gilles Duranton gave the keynote, "The Promises, Problems, and Policy Pitfalls of Urban Development", and Stephen Redding, Nick Tsivanidis and Roman Zarate led a workshop on using quantitative spatial models for policy. I was on the organising committee and chaired the Young Urban Economist Workshop, where Edward Glaeser gave the keynote.]{.desc}
+  [Yvonne Aki-Sawyerr, Mayor of Freetown, spoke in the opening session and in a policy session on planning in African cities with Charles Hinga, Kenya's Principal Secretary for Housing and Urban Development. Gilles Duranton gave the keynote, "The Promises, Problems, and Policy Pitfalls of Urban Development", and Stephen Redding, Nick Tsivanidis and Roman Zarate led a workshop on using quantitative spatial models for policy. I was on the organising and academic committees and chaired the Young Urban Economist Workshop, where Edward Glaeser gave the keynote.]{.desc}
   [[IGC event page](https://www.theigc.org/events/8th-urbanisation-and-poverty-reduction-conference) [World Bank event page and agenda](https://www.worldbank.org/en/events/2024/03/07/8th-urbanization-and-poverty-reduction-research-conference) [Videos](https://www.youtube.com/playlist?list=PL2gnsP0zo0wd-e6N10GTEaxWjl_ysNP4I)]{.links}
 
 - **7th: Climate Change and Sustainable Cities**
@@ -53,8 +56,8 @@ chaired in 2024 and 2025.
 ## Young Urban Economist Workshop {#young-urban-economist-workshop}
 
 The Young Urban Economist Workshop gives young scholars a session of their own
-at the conference. They are chosen through the conference's international call
-for papers, and each receives feedback on their paper from senior economists,
+at the conference. Since 2024 they have been chosen through the conference's
+international call for papers, and each receives feedback on their paper from senior economists,
 in recent years the conference's keynote speakers. For the 2024 edition, the
 organisers also funded travel and accommodation for selected young scholars and
 for selected scholars from developing countries.
