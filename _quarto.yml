@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: _site
-  post-render: _tools/archive_meta.py
+  post-render:
+    - _tools/archive_meta.py
+    - _tools/site_meta.py
   resources:
     - CNAME
     - assets/
@@ -11,6 +13,7 @@ website:
   title: "Oliver Harman"
   description: "Oliver Harman is an economic geographer and spatial economist at LSE and the University of Oxford, working on decentralisation, urbanisation and local public goods in Africa, and on global value chains and regional development."
   site-url: https://www.oliverharman.me
+  image: /assets/social-card.png
   favicon: assets/favicon.png
   open-graph: true
   twitter-card:
@@ -60,7 +63,7 @@ website:
 
   page-footer:
     left: "Oliver Harman &middot; o.harman@lse.ac.uk"
-    right: "[LSE profile](https://www.lse.ac.uk/people/oliver-harman) &middot; [Africa Urban Lab](https://www.asezanzibar.com/africa-urban-lab)"
+    right: "[LSE profile](https://www.lse.ac.uk/people/oliver-harman) &middot; [Africa Urban Lab](https://www.asezanzibar.com/africa-urban-lab) &middot; [ORCID](https://orcid.org/0000-0001-7459-1470)"
 
 format:
   html:

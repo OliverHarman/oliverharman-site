@@ -1,6 +1,6 @@
 ---
 title: "Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions"
-description: "Best practice for measuring the economic impact of transport, land-use planning and resilience interventions in cities, and the research gaps the programme could fill."
+description: "Best practice for measuring the economic impact of transport, land-use planning and resilience interventions in cities, and the research gaps to fill."
 google-scholar: true
 appendix-cite-as: false
 citation:

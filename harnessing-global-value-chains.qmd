@@ -1,7 +1,7 @@
 ---
 title: "Harnessing Global Value Chains for Regional Development"
 subtitle: "How to Upgrade through Regional Policy, FDI and Trade"
-description: "The 2023 Regional Studies Policy Impact Book by Riccardo Crescenzi and Oliver Harman, with its reviews, the policy documents that cite it, and the governments and agencies that have used it."
+description: "The 2023 Regional Studies Policy Impact Book by Riccardo Crescenzi and Oliver Harman, with its reviews and the governments and agencies that have used it."
 ---
 
 ```{=html}

@@ -121,7 +121,7 @@ European Union.
 - **Assessment Framework for Measuring Economic Success in Transport, Land-Use Planning and Resilience Interventions**
   [Collier, P., Glaeser, E., Venables, A.J., Delbridge, V., Harman, O., and Blake, M.]{.authors}
   [Global Future Cities Policy Framing Paper. UN-Habitat, November 2018]{.venue}
-  [Best practice for measuring the economic impact of transport, land-use planning and resilience interventions in cities, and the research gaps the programme could fill.]{.desc}
+  [Best practice for measuring the economic impact of transport, land-use planning and resilience interventions in cities, and the research gaps to fill.]{.desc}
   [[Summary and citation](assessment-framework-economic-success-cities/index.qmd) [PDF](assessment-framework-economic-success-cities/assessment-framework-economic-success-cities.pdf)]{.links}
 :::
 

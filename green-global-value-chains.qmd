@@ -1,7 +1,7 @@
 ---
 title: "Green Global Value Chains for Sustainable Development"
 subtitle: "Environmental Upgrading in a Fragmented Spatial Economy"
-description: "A Cambridge Element by Riccardo Crescenzi and Oliver Harman on green global value chains, green foreign direct investment and environmental upgrading. Published by Cambridge University Press in November 2026, open access on Cambridge Core."
+description: "A Cambridge Element by Riccardo Crescenzi and Oliver Harman on green global value chains and environmental upgrading, published open access in November 2026."
 ---
 
 ```{=html}
