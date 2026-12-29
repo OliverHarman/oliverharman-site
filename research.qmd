@@ -258,7 +258,7 @@ Drafts not linked below are available on request.
 
 ::: {.pubs}
 - **Co-organiser, [Urbanisation and Development Conference](urbanisation-development-conference.qmd)** (2019–2025)
-  [Research conference and policy workshop with the World Bank and George Washington University, held as the Urbanisation and Poverty Reduction Research Conference until 2024. I co-organised the 7th to 9th editions, sat on the academic committee for the 8th and 9th, and organised the IGC's policy workshop at the 6th]{.venue}
+  [Research conference and policy workshop with the World Bank and George Washington University, held as the Urbanisation and Poverty Reduction Research Conference until 2024. I co-organised the 7th to 9th editions, led the call for papers and its academic committee for the 8th and 9th, and organised the IGC's policy workshop at the 6th]{.venue}
   [**9th** (2025, Cape Town): *Urban Economics in Action: Addressing African Cities' Challenges* &nbsp; **8th** (2024, Washington DC): *Urban Expansion and the Future Spatial Organisation of Cities* &nbsp; **7th** (2023, Washington DC): *Climate Change and Sustainable Cities* &nbsp; **6th** (2019, Washington DC): *People, Markets and Cities* &nbsp; [Speakers, videos and links](urbanisation-development-conference.qmd)]{.edition}
 
 - **Regional Studies Association Research Network on Green Global Value Chains for Sustainable Regional Development** (2025–)
